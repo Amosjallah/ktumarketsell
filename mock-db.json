@@ -1150,6 +1150,3364 @@
       "reviewCount": 0,
       "createdAt": "2026-08-07T08:23:51.773Z",
       "updatedAt": "2026-08-07T08:25:16.569Z"
+    },
+    {
+      "id": "3a3c7aba-45f3-48db-ac37-51c77cfdedcc",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "e09938df-3e9b-47f9-bad8-277847381764",
+      "title": "Wireless Over-Ear Headphones, Active Noise Cancelling, 40H Battery, Matte Black",
+      "slug": "wireless-over-ear-headphones-active-noise-cancelling-40h-bat-fdedcc",
+      "description": "Wireless Over-Ear Headphones, Active Noise Cancelling, 40H Battery, Matte Black. Genuine electronics with warranty and fast campus delivery.",
+      "price": 199.99,
+      "compareAtPrice": 259.99,
+      "images": [
+        "/images/products/premium_headphones.png",
+        "/images/products/headphones_silver.png",
+        "/images/products/headphones_navy.png",
+        "/images/products/headphones_feature1.png"
+      ],
+      "variants": [
+        {
+          "id": "f428f663-ffc1-4ce2-8b19-ae1b9e0fdd76",
+          "name": "Colour",
+          "value": "Matte Black",
+          "price": 0
+        },
+        {
+          "id": "776d83a5-4da2-4f17-8576-84ce696240ae",
+          "name": "Colour",
+          "value": "Silver White",
+          "price": 0
+        },
+        {
+          "id": "8caee128-a8d7-4b22-847b-8505efbc28eb",
+          "name": "Colour",
+          "value": "Midnight Navy",
+          "price": 0
+        },
+        {
+          "id": "84e8c139-5d1e-4418-b149-5682b5a0f6ad",
+          "name": "Warranty",
+          "value": "1 Year",
+          "price": 0
+        },
+        {
+          "id": "87cb7034-e832-4944-9212-670024122d41",
+          "name": "Warranty",
+          "value": "2 Year Accidental",
+          "price": 0
+        }
+      ],
+      "stock": 20,
+      "sku": "KTU-NEW-001",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 6,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "7abc36de-5c4c-4c7b-804f-f51be9705fc6",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "e09938df-3e9b-47f9-bad8-277847381764",
+      "title": "True Wireless Earbuds with LED Charging Case, Bluetooth 5.3, IPX7 Waterproof",
+      "slug": "true-wireless-earbuds-with-led-charging-case-bluetooth-53-ip-705fc6",
+      "description": "True Wireless Earbuds with LED Charging Case, Bluetooth 5.3, IPX7 Waterproof. Genuine electronics with warranty and fast campus delivery.",
+      "price": 135,
+      "compareAtPrice": 175,
+      "images": [
+        "/images/products/headphones_white.png",
+        "/images/products/electronics_1.png",
+        "/images/products/electronics_2.png"
+      ],
+      "variants": [
+        {
+          "id": "4efe5c88-92ad-46c3-8845-9480676f27cc",
+          "name": "Colour",
+          "value": "Pearl White",
+          "price": 0
+        },
+        {
+          "id": "9a6934a7-02e3-46e1-9412-8e42e136436a",
+          "name": "Colour",
+          "value": "Obsidian Black",
+          "price": 0
+        },
+        {
+          "id": "53c50c66-ea58-40c7-87e8-31c5102dfd72",
+          "name": "Colour",
+          "value": "Neon Pink",
+          "price": 0
+        }
+      ],
+      "stock": 37,
+      "sku": "KTU-NEW-002",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 19,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "3fa63e69-24b4-424d-a47a-447131db0941",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "e09938df-3e9b-47f9-bad8-277847381764",
+      "title": "65W GaN USB-C Fast Charger, Dual Port, For Laptops and Phones",
+      "slug": "65w-gan-usb-c-fast-charger-dual-port-for-laptops-and-phones-db0941",
+      "description": "65W GaN USB-C Fast Charger, Dual Port, For Laptops and Phones. Genuine electronics with warranty and fast campus delivery.",
+      "price": 95,
+      "compareAtPrice": 130,
+      "images": [
+        "/images/products/electronics_2.png",
+        "/images/products/electronics_1.png"
+      ],
+      "variants": [],
+      "stock": 54,
+      "sku": "KTU-NEW-003",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 32,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "ecd492da-f47a-4b13-ae38-61b16ab727c2",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "e09938df-3e9b-47f9-bad8-277847381764",
+      "title": "10000mAh Slim Power Bank, Dual USB-A and USB-C PD, Fast Charge",
+      "slug": "10000mah-slim-power-bank-dual-usb-a-and-usb-c-pd-fast-charge-b727c2",
+      "description": "10000mAh Slim Power Bank, Dual USB-A and USB-C PD, Fast Charge. Genuine electronics with warranty and fast campus delivery.",
+      "price": 85,
+      "compareAtPrice": 120,
+      "images": [
+        "/images/products/electronics_1.png",
+        "/images/products/electronics_2.png"
+      ],
+      "variants": [
+        {
+          "id": "1b01f524-ce9a-49a4-bcfc-d17b75eb47c9",
+          "name": "Capacity",
+          "value": "10000mAh",
+          "price": 0
+        },
+        {
+          "id": "a3e9f187-b95e-4f84-b808-be849bbad3d0",
+          "name": "Capacity",
+          "value": "20000mAh",
+          "price": 0
+        }
+      ],
+      "stock": 71,
+      "sku": "KTU-NEW-004",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 45,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "89dd84bd-214d-4e12-8427-e0a6a5c12c82",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "e09938df-3e9b-47f9-bad8-277847381764",
+      "title": "Mechanical Gaming Keyboard, RGB Backlit, Hot-Swappable Switches",
+      "slug": "mechanical-gaming-keyboard-rgb-backlit-hot-swappable-switche-c12c82",
+      "description": "Mechanical Gaming Keyboard, RGB Backlit, Hot-Swappable Switches. Genuine electronics with warranty and fast campus delivery.",
+      "price": 189,
+      "compareAtPrice": 249,
+      "images": [
+        "/images/products/mechanical_keyboard.png",
+        "/images/products/keyboard_black.png",
+        "/images/products/keyboard_feature1.png"
+      ],
+      "variants": [
+        {
+          "id": "bd7db01c-81ee-40db-b8d8-084133fbd3d2",
+          "name": "Switch",
+          "value": "Linear Quiet",
+          "price": 0
+        },
+        {
+          "id": "67c0cb11-7e0e-4687-9b46-8f4f90c90c26",
+          "name": "Switch",
+          "value": "Tactile Clicky",
+          "price": 0
+        },
+        {
+          "id": "a218d89f-aff6-4374-a121-13f9fdef6330",
+          "name": "Layout",
+          "value": "75%",
+          "price": 0
+        },
+        {
+          "id": "f88766da-3a65-439f-ad80-6fd8db20f75e",
+          "name": "Layout",
+          "value": "Full Size",
+          "price": 0
+        }
+      ],
+      "stock": 88,
+      "sku": "KTU-NEW-005",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 58,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "f0d4a453-8122-47b8-9e4c-b4c4e90afded",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "e09938df-3e9b-47f9-bad8-277847381764",
+      "title": "Ultra-Thin 15.6 Inch Laptop, 16GB RAM, 1TB SSD, Backlit Keyboard",
+      "slug": "ultra-thin-156-inch-laptop-16gb-ram-1tb-ssd-backlit-keyboard-0afded",
+      "description": "Ultra-Thin 15.6 Inch Laptop, 16GB RAM, 1TB SSD, Backlit Keyboard. Genuine electronics with warranty and fast campus delivery.",
+      "price": 1299,
+      "compareAtPrice": 1599,
+      "images": [
+        "/images/products/premium_laptop.png",
+        "/images/products/laptop_grey.png",
+        "/images/products/laptop_feature1.png"
+      ],
+      "variants": [
+        {
+          "id": "0ca29e75-0c58-49b3-83aa-f5214448343e",
+          "name": "Storage",
+          "value": "512GB SSD",
+          "price": 0
+        },
+        {
+          "id": "86ed1da4-229e-46a4-a836-3ee97087d15e",
+          "name": "Storage",
+          "value": "1TB SSD",
+          "price": 0
+        },
+        {
+          "id": "3c39e277-eb57-44c3-98b2-eeacf191b7b0",
+          "name": "Storage",
+          "value": "2TB SSD",
+          "price": 0
+        },
+        {
+          "id": "d211780f-1785-48d4-a254-8203e2c4867f",
+          "name": "RAM",
+          "value": "16GB",
+          "price": 0
+        },
+        {
+          "id": "1cdf9210-8f5e-4a97-9440-c45264b91d93",
+          "name": "RAM",
+          "value": "32GB",
+          "price": 0
+        }
+      ],
+      "stock": 105,
+      "sku": "KTU-NEW-006",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 16,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "4a6c9945-ffa3-431b-a119-e26d5bdcc13c",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "e09938df-3e9b-47f9-bad8-277847381764",
+      "title": "4K Camera Drone with 3-Axis Gimbal and 30-Minute Flight Time",
+      "slug": "4k-camera-drone-with-3-axis-gimbal-and-30-minute-flight-time-dcc13c",
+      "description": "4K Camera Drone with 3-Axis Gimbal and 30-Minute Flight Time. Genuine electronics with warranty and fast campus delivery.",
+      "price": 899,
+      "compareAtPrice": 1199,
+      "images": [
+        "/images/products/drone_camera.png",
+        "/images/products/drone_white.png",
+        "/images/products/drone_feature1.png"
+      ],
+      "variants": [
+        {
+          "id": "ede753a4-01f5-4a8c-864e-6a38ff01386f",
+          "name": "Bundle",
+          "value": "Standard",
+          "price": 0
+        },
+        {
+          "id": "fdea1a65-8f48-4c6c-8137-b83e80141f30",
+          "name": "Bundle",
+          "value": "Fly More Combo",
+          "price": 0
+        }
+      ],
+      "stock": 122,
+      "sku": "KTU-NEW-007",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 29,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "d9a3d826-92d4-432f-9bac-dd0ffd96feea",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "e09938df-3e9b-47f9-bad8-277847381764",
+      "title": "Smart Fitness Tracker Watch, Heart Rate and Sleep Monitor, Waterproof",
+      "slug": "smart-fitness-tracker-watch-heart-rate-and-sleep-monitor-wat-96feea",
+      "description": "Smart Fitness Tracker Watch, Heart Rate and Sleep Monitor, Waterproof. Genuine electronics with warranty and fast campus delivery.",
+      "price": 140,
+      "compareAtPrice": 180,
+      "images": [
+        "/images/products/watch_feature1.png",
+        "/images/products/watch_rosegold.png",
+        "/images/products/premium_watch.png"
+      ],
+      "variants": [
+        {
+          "id": "090c2346-cd56-4384-aaec-a05d3e9a9287",
+          "name": "Strap",
+          "value": "Silicone Black",
+          "price": 0
+        },
+        {
+          "id": "4096c6c9-5c47-4db7-bc8e-ffef7da3128a",
+          "name": "Strap",
+          "value": "Steel Mesh Silver",
+          "price": 0
+        },
+        {
+          "id": "e9007660-64d6-4fe9-8cf8-7c4b41ed6ba3",
+          "name": "Strap",
+          "value": "Leather Brown",
+          "price": 0
+        }
+      ],
+      "stock": 139,
+      "sku": "KTU-NEW-008",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 42,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "99cfe4b2-42e6-4def-aae1-f946df4ca483",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "e09938df-3e9b-47f9-bad8-277847381764",
+      "title": "Bluetooth Soundbar, 120W Deep Bass, Wall-Mountable Home Theatre",
+      "slug": "bluetooth-soundbar-120w-deep-bass-wall-mountable-home-theatr-4ca483",
+      "description": "Bluetooth Soundbar, 120W Deep Bass, Wall-Mountable Home Theatre. Genuine electronics with warranty and fast campus delivery.",
+      "price": 320,
+      "compareAtPrice": 420,
+      "images": [
+        "/images/products/electronics_1.png",
+        "/images/products/premium_headphones.png"
+      ],
+      "variants": [],
+      "stock": 26,
+      "sku": "KTU-NEW-009",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 55,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "e1ca117f-5bb6-4929-bfd7-8291b1d0f10d",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "e09938df-3e9b-47f9-bad8-277847381764",
+      "title": "1080p Webcam with Dual Microphone and Auto Light Correction",
+      "slug": "1080p-webcam-with-dual-microphone-and-auto-light-correction-d0f10d",
+      "description": "1080p Webcam with Dual Microphone and Auto Light Correction. Genuine electronics with warranty and fast campus delivery.",
+      "price": 75,
+      "compareAtPrice": 99,
+      "images": [
+        "/images/products/electronics_2.png",
+        "/images/products/laptop_feature1.png"
+      ],
+      "variants": [],
+      "stock": 43,
+      "sku": "KTU-NEW-010",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 13,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "78d0abe9-5a3b-4f47-a375-30bd763bda2b",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "e09938df-3e9b-47f9-bad8-277847381764",
+      "title": "USB-C Docking Station, 9-in-1 HDMI 4K, Card Reader and Ethernet",
+      "slug": "usb-c-docking-station-9-in-1-hdmi-4k-card-reader-and-etherne-3bda2b",
+      "description": "USB-C Docking Station, 9-in-1 HDMI 4K, Card Reader and Ethernet. Genuine electronics with warranty and fast campus delivery.",
+      "price": 165,
+      "compareAtPrice": 220,
+      "images": [
+        "/images/products/laptop_feature1.png",
+        "/images/products/laptop_grey.png"
+      ],
+      "variants": [],
+      "stock": 60,
+      "sku": "KTU-NEW-011",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 26,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "29cb3592-1d79-4c01-b7f4-f3943eda0da0",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "e09938df-3e9b-47f9-bad8-277847381764",
+      "title": "Portable Bluetooth Speaker, 360 Sound, IPX7 Waterproof, 24H Playtime",
+      "slug": "portable-bluetooth-speaker-360-sound-ipx7-waterproof-24h-pla-da0da0",
+      "description": "Portable Bluetooth Speaker, 360 Sound, IPX7 Waterproof, 24H Playtime. Genuine electronics with warranty and fast campus delivery.",
+      "price": 110,
+      "compareAtPrice": 150,
+      "images": [
+        "/images/products/electronics_1.png",
+        "/images/products/premium_headphones.png",
+        "/images/products/headphones_feature1.png"
+      ],
+      "variants": [
+        {
+          "id": "26a207bf-96d0-45e6-a5fe-a908c94f528f",
+          "name": "Colour",
+          "value": "Charcoal",
+          "price": 0
+        },
+        {
+          "id": "4d9c72db-56d9-4d63-a54e-5a5c2aa800b4",
+          "name": "Colour",
+          "value": "Ocean Blue",
+          "price": 0
+        }
+      ],
+      "stock": 77,
+      "sku": "KTU-NEW-012",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 39,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "55fff51d-6df0-4385-8728-399d0a67bc5b",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Men Classic Oxford Cotton Shirt, Slim Fit, Long Sleeve",
+      "slug": "men-classic-oxford-cotton-shirt-slim-fit-long-sleeve-67bc5b",
+      "description": "Men Classic Oxford Cotton Shirt, Slim Fit, Long Sleeve. Premium quality apparel with a comfortable modern fit.",
+      "price": 120,
+      "compareAtPrice": 160,
+      "images": [
+        "/images/products/mens_shirt_main.png",
+        "/images/products/fashion_1.png"
+      ],
+      "variants": [
+        {
+          "id": "fc6c16a4-f51e-441c-9869-815695100ad1",
+          "name": "Size",
+          "value": "S",
+          "price": 0
+        },
+        {
+          "id": "25beb75a-8e47-4ac2-b6d8-fad36b4be81d",
+          "name": "Size",
+          "value": "M",
+          "price": 0
+        },
+        {
+          "id": "1ea6853a-e219-4064-a967-6374ff41c057",
+          "name": "Size",
+          "value": "L",
+          "price": 0
+        },
+        {
+          "id": "03cfb7f8-1e10-46ad-87ba-ab73aafa740b",
+          "name": "Size",
+          "value": "XL",
+          "price": 0
+        },
+        {
+          "id": "a2edcc74-20fe-4c7e-a98e-3465cb26ac50",
+          "name": "Colour",
+          "value": "White",
+          "price": 0
+        },
+        {
+          "id": "c2f14ba6-6761-40d7-8969-8d8525cad578",
+          "name": "Colour",
+          "value": "Sky Blue",
+          "price": 0
+        }
+      ],
+      "stock": 94,
+      "sku": "KTU-NEW-013",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 52,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "05a3d73b-fedf-4f5e-98ee-9989ad63983a",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Men Slim-Fit Stretch Chinos, Business Casual, Navy",
+      "slug": "men-slim-fit-stretch-chinos-business-casual-navy-63983a",
+      "description": "Men Slim-Fit Stretch Chinos, Business Casual, Navy. Premium quality apparel with a comfortable modern fit.",
+      "price": 145,
+      "compareAtPrice": 190,
+      "images": [
+        "/images/products/mens_chinos_main.png",
+        "/images/products/fashion_2.png"
+      ],
+      "variants": [
+        {
+          "id": "d80574ee-75b4-4a0e-b09a-7edaeb392fa5",
+          "name": "Size",
+          "value": "30",
+          "price": 0
+        },
+        {
+          "id": "7a15da88-e0dd-471d-ac64-f99f7af3854c",
+          "name": "Size",
+          "value": "32",
+          "price": 0
+        },
+        {
+          "id": "ce21f8a0-950f-46d9-a3af-3dd0f794c38e",
+          "name": "Size",
+          "value": "34",
+          "price": 0
+        },
+        {
+          "id": "0c960d47-bdfb-4680-b8e9-36093dd2542d",
+          "name": "Size",
+          "value": "36",
+          "price": 0
+        }
+      ],
+      "stock": 111,
+      "sku": "KTU-NEW-014",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 10,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "7b0d3bbe-f6ac-4e16-85da-1f568f33ded4",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Men Water-Resistant Bomber Jacket with Zip Pockets",
+      "slug": "men-water-resistant-bomber-jacket-with-zip-pockets-33ded4",
+      "description": "Men Water-Resistant Bomber Jacket with Zip Pockets. Premium quality apparel with a comfortable modern fit.",
+      "price": 260,
+      "compareAtPrice": 340,
+      "images": [
+        "/images/products/mens_jacket_main.png",
+        "/images/products/mens_parka_main.png"
+      ],
+      "variants": [
+        {
+          "id": "c756b387-66e3-44c2-8690-80a8cb852025",
+          "name": "Size",
+          "value": "M",
+          "price": 0
+        },
+        {
+          "id": "47b44e83-522e-482b-a93e-11ca4873969c",
+          "name": "Size",
+          "value": "L",
+          "price": 0
+        },
+        {
+          "id": "336f405f-0bae-462a-a86d-6deff6c232cd",
+          "name": "Size",
+          "value": "XL",
+          "price": 0
+        }
+      ],
+      "stock": 128,
+      "sku": "KTU-NEW-015",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 23,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "cf68c45c-7c9b-4cc1-95ec-d2562b867704",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Men Two-Piece Slim Fit Business Suit, Wool Blend",
+      "slug": "men-two-piece-slim-fit-business-suit-wool-blend-867704",
+      "description": "Men Two-Piece Slim Fit Business Suit, Wool Blend. Premium quality apparel with a comfortable modern fit.",
+      "price": 480,
+      "compareAtPrice": 650,
+      "images": [
+        "/images/products/mens_suit_main.png",
+        "/images/products/fashion_1.png"
+      ],
+      "variants": [
+        {
+          "id": "2c2b00d2-ea9f-4b34-b2f5-0adccb2b2129",
+          "name": "Size",
+          "value": "M",
+          "price": 0
+        },
+        {
+          "id": "497269c3-7fb7-441d-8d95-b46b435512b9",
+          "name": "Size",
+          "value": "L",
+          "price": 0
+        },
+        {
+          "id": "7858b4dd-34f1-42ce-90f7-3f93a05ce175",
+          "name": "Size",
+          "value": "XL",
+          "price": 0
+        },
+        {
+          "id": "1f6b13a6-976a-4827-81f4-ae0fcd9dd4de",
+          "name": "Colour",
+          "value": "Charcoal",
+          "price": 0
+        },
+        {
+          "id": "b97b2f67-ed14-43c4-9164-f9542377ce60",
+          "name": "Colour",
+          "value": "Navy",
+          "price": 0
+        }
+      ],
+      "stock": 145,
+      "sku": "KTU-NEW-016",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 36,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "37242b77-ed2e-4340-9a58-6192bda31f45",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Men Premium Cotton Graphic T-Shirt, Crew Neck",
+      "slug": "men-premium-cotton-graphic-t-shirt-crew-neck-a31f45",
+      "description": "Men Premium Cotton Graphic T-Shirt, Crew Neck. Premium quality apparel with a comfortable modern fit.",
+      "price": 75,
+      "compareAtPrice": 100,
+      "images": [
+        "/images/products/mens_tshirt_main.png",
+        "/images/products/fashion_1.png"
+      ],
+      "variants": [
+        {
+          "id": "e3103aba-cbc2-4c98-8bb3-e86966651bec",
+          "name": "Size",
+          "value": "S",
+          "price": 0
+        },
+        {
+          "id": "454da0d8-36cb-4add-b1b1-f021099b4609",
+          "name": "Size",
+          "value": "M",
+          "price": 0
+        },
+        {
+          "id": "1a151986-d98a-4a1b-90d3-314eea6b2079",
+          "name": "Size",
+          "value": "L",
+          "price": 0
+        },
+        {
+          "id": "83fcdaa2-1e21-4e6f-9672-0bd7148dd22f",
+          "name": "Size",
+          "value": "XL",
+          "price": 0
+        }
+      ],
+      "stock": 32,
+      "sku": "KTU-NEW-017",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 49,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "615f02e4-3340-4ba7-ac10-b1e986089c10",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Men Fleece Joggers, Tapered Fit with Elastic Cuffs",
+      "slug": "men-fleece-joggers-tapered-fit-with-elastic-cuffs-089c10",
+      "description": "Men Fleece Joggers, Tapered Fit with Elastic Cuffs. Premium quality apparel with a comfortable modern fit.",
+      "price": 110,
+      "compareAtPrice": 145,
+      "images": [
+        "/images/products/mens_joggers_main.png",
+        "/images/products/fashion_2.png"
+      ],
+      "variants": [
+        {
+          "id": "2f2500a3-e0b3-446e-8681-6a8b2f98d38a",
+          "name": "Size",
+          "value": "S",
+          "price": 0
+        },
+        {
+          "id": "8a340f01-df12-43c7-8511-60895ce51e28",
+          "name": "Size",
+          "value": "M",
+          "price": 0
+        },
+        {
+          "id": "6569f736-5c69-4420-8e19-b5acb771dd64",
+          "name": "Size",
+          "value": "L",
+          "price": 0
+        },
+        {
+          "id": "90bb72ac-0485-47da-aa9e-46af902fbe61",
+          "name": "Size",
+          "value": "XL",
+          "price": 0
+        }
+      ],
+      "stock": 49,
+      "sku": "KTU-NEW-018",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 7,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "7f30b2b8-744a-4d1f-a1f2-08b92d264914",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Women Tailored Single-Breasted Blazer, Office Wear",
+      "slug": "women-tailored-single-breasted-blazer-office-wear-264914",
+      "description": "Women Tailored Single-Breasted Blazer, Office Wear. Premium quality apparel with a comfortable modern fit.",
+      "price": 220,
+      "compareAtPrice": 300,
+      "images": [
+        "/images/products/womens_blazer_main.png",
+        "/images/products/fashion_1.png"
+      ],
+      "variants": [
+        {
+          "id": "22019e85-d343-4af4-b291-a5033d5e69f4",
+          "name": "Size",
+          "value": "S",
+          "price": 0
+        },
+        {
+          "id": "18a87db4-aadf-41cf-bf59-80943710478e",
+          "name": "Size",
+          "value": "M",
+          "price": 0
+        },
+        {
+          "id": "35c41d9d-d812-4eb4-a773-4e9802d61c7c",
+          "name": "Size",
+          "value": "L",
+          "price": 0
+        },
+        {
+          "id": "a1dcadbd-c019-41ad-af88-cb241658d303",
+          "name": "Colour",
+          "value": "Black",
+          "price": 0
+        },
+        {
+          "id": "c454387e-6609-457d-b092-60df7bdbd014",
+          "name": "Colour",
+          "value": "Navy",
+          "price": 0
+        }
+      ],
+      "stock": 66,
+      "sku": "KTU-NEW-019",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 20,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "bda4a8ef-d862-44ec-a62c-784e61b57357",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Women Silk-Blend Blouse, Long Sleeve, Elegant Drape",
+      "slug": "women-silk-blend-blouse-long-sleeve-elegant-drape-b57357",
+      "description": "Women Silk-Blend Blouse, Long Sleeve, Elegant Drape. Premium quality apparel with a comfortable modern fit.",
+      "price": 130,
+      "compareAtPrice": 175,
+      "images": [
+        "/images/products/womens_blouse_main.png",
+        "/images/products/fashion_2.png"
+      ],
+      "variants": [
+        {
+          "id": "1775e46e-3b84-4442-8855-36e3759d6717",
+          "name": "Size",
+          "value": "S",
+          "price": 0
+        },
+        {
+          "id": "5148f7eb-aa3a-45a3-a6d6-605bd6a5fe39",
+          "name": "Size",
+          "value": "M",
+          "price": 0
+        },
+        {
+          "id": "c367d4d5-a947-4987-a177-a0b49684e830",
+          "name": "Size",
+          "value": "L",
+          "price": 0
+        }
+      ],
+      "stock": 83,
+      "sku": "KTU-NEW-020",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 33,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "ca119575-f382-48da-8918-2da6eb7e2071",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Women High-Waist Skinny Jeans, Stretch Denim",
+      "slug": "women-high-waist-skinny-jeans-stretch-denim-7e2071",
+      "description": "Women High-Waist Skinny Jeans, Stretch Denim. Premium quality apparel with a comfortable modern fit.",
+      "price": 150,
+      "compareAtPrice": 200,
+      "images": [
+        "/images/products/womens_jeans_main.png",
+        "/images/products/fashion_1.png"
+      ],
+      "variants": [
+        {
+          "id": "d220d9ac-d3f0-4d50-95a9-6df04aad8464",
+          "name": "Size",
+          "value": "26",
+          "price": 0
+        },
+        {
+          "id": "600ee999-65ae-474d-9db5-7921cdaa96a7",
+          "name": "Size",
+          "value": "28",
+          "price": 0
+        },
+        {
+          "id": "9413aaaa-a5ad-4723-97fe-79cec293f07e",
+          "name": "Size",
+          "value": "30",
+          "price": 0
+        },
+        {
+          "id": "1bdeae7b-194c-420d-9082-7fbdf9bc0e06",
+          "name": "Size",
+          "value": "32",
+          "price": 0
+        }
+      ],
+      "stock": 100,
+      "sku": "KTU-NEW-021",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 46,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "7977a7e2-98ab-44e9-a986-84bd0126ea36",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Women Seamless Yoga Leggings, Squat-Proof, High Rise",
+      "slug": "women-seamless-yoga-leggings-squat-proof-high-rise-26ea36",
+      "description": "Women Seamless Yoga Leggings, Squat-Proof, High Rise. Premium quality apparel with a comfortable modern fit.",
+      "price": 95,
+      "compareAtPrice": 130,
+      "images": [
+        "/images/products/womens_leggings_main.png",
+        "/images/products/fashion_2.png"
+      ],
+      "variants": [
+        {
+          "id": "e331d955-15bf-4cfd-96ef-dd8436a3378a",
+          "name": "Size",
+          "value": "S",
+          "price": 0
+        },
+        {
+          "id": "950fbbf8-e3cc-44f2-8ee3-c09bdf4c8b71",
+          "name": "Size",
+          "value": "M",
+          "price": 0
+        },
+        {
+          "id": "d303fb07-cb4e-4d5e-a51b-cae766cf900a",
+          "name": "Size",
+          "value": "L",
+          "price": 0
+        },
+        {
+          "id": "ab94ef45-10b5-40ea-a403-a96d7e5a7fbc",
+          "name": "Colour",
+          "value": "Black",
+          "price": 0
+        },
+        {
+          "id": "1ad8db65-b972-48ed-ad86-01b0a8431c37",
+          "name": "Colour",
+          "value": "Olive",
+          "price": 0
+        }
+      ],
+      "stock": 117,
+      "sku": "KTU-NEW-022",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 59,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "0f5cf03e-0794-4858-9c26-522a929565f6",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Unisex Heavyweight Fleece Streetwear Hoodie",
+      "slug": "unisex-heavyweight-fleece-streetwear-hoodie-9565f6",
+      "description": "Unisex Heavyweight Fleece Streetwear Hoodie. Premium quality apparel with a comfortable modern fit.",
+      "price": 130,
+      "compareAtPrice": 175,
+      "images": [
+        "/images/products/fashion_1.png",
+        "/images/products/fashion_2.png"
+      ],
+      "variants": [
+        {
+          "id": "d188d042-9f0c-4801-8973-5c69f315d212",
+          "name": "Size",
+          "value": "M",
+          "price": 0
+        },
+        {
+          "id": "18547d47-7553-47d6-8ba0-bf6181f8a16a",
+          "name": "Size",
+          "value": "L",
+          "price": 0
+        },
+        {
+          "id": "ad3e4513-cb26-4071-9a21-4cc9f95640a1",
+          "name": "Size",
+          "value": "XL",
+          "price": 0
+        },
+        {
+          "id": "a45cab83-7680-4770-9dbb-f15e659cd376",
+          "name": "Colour",
+          "value": "Oatmeal",
+          "price": 0
+        },
+        {
+          "id": "cbe6e6a9-7faf-4baa-87eb-78067565d4a5",
+          "name": "Colour",
+          "value": "Charcoal",
+          "price": 0
+        },
+        {
+          "id": "c70478cd-c894-4593-9265-2bae7230de92",
+          "name": "Colour",
+          "value": "Forest Green",
+          "price": 0
+        }
+      ],
+      "stock": 134,
+      "sku": "KTU-NEW-023",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 17,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "a2a83b64-7018-449b-90cd-5bd4257b8b7f",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Women Satin Pyjama Set, Long Sleeve, Comfort Fit",
+      "slug": "women-satin-pyjama-set-long-sleeve-comfort-fit-7b8b7f",
+      "description": "Women Satin Pyjama Set, Long Sleeve, Comfort Fit. Premium quality apparel with a comfortable modern fit.",
+      "price": 105,
+      "compareAtPrice": 140,
+      "images": [
+        "/images/products/womens_pajama_main.png",
+        "/images/products/fashion_1.png"
+      ],
+      "variants": [
+        {
+          "id": "cf608e6b-c0da-4395-b13c-a915c3df5308",
+          "name": "Size",
+          "value": "S",
+          "price": 0
+        },
+        {
+          "id": "fd94ad9b-44c7-4151-9a61-3abcedde54e3",
+          "name": "Size",
+          "value": "M",
+          "price": 0
+        },
+        {
+          "id": "b7b0a7e8-fc8f-4c1b-8597-176ca6a71f60",
+          "name": "Size",
+          "value": "L",
+          "price": 0
+        }
+      ],
+      "stock": 21,
+      "sku": "KTU-NEW-024",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 30,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "0b4843ad-c54b-4bae-8779-bc0c06b97d3c",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Luxury Genuine Leather Tote Handbag, Camel Brown, Gold Hardware",
+      "slug": "luxury-genuine-leather-tote-handbag-camel-brown-gold-hardwar-b97d3c",
+      "description": "Luxury Genuine Leather Tote Handbag, Camel Brown, Gold Hardware. Premium quality apparel with a comfortable modern fit.",
+      "price": 450,
+      "compareAtPrice": 600,
+      "images": [
+        "/images/products/leather_tote_bag.png",
+        "/images/products/tote_black.png",
+        "/images/products/tote_feature1.png"
+      ],
+      "variants": [
+        {
+          "id": "cf8455f7-a852-4882-abe5-900a7221ecf9",
+          "name": "Colour",
+          "value": "Camel Brown",
+          "price": 0
+        },
+        {
+          "id": "1cb98242-6a05-4d4f-83ad-4cbd8d2777d8",
+          "name": "Colour",
+          "value": "Midnight Black",
+          "price": 0
+        }
+      ],
+      "stock": 38,
+      "sku": "KTU-NEW-025",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 43,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "3a0a5580-1ef4-4285-9fa2-662097981904",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "Unisex Designer Sneakers, Cushioned Sole, White and Red",
+      "slug": "unisex-designer-sneakers-cushioned-sole-white-and-red-981904",
+      "description": "Unisex Designer Sneakers, Cushioned Sole, White and Red. Premium quality apparel with a comfortable modern fit.",
+      "price": 240,
+      "compareAtPrice": 320,
+      "images": [
+        "/images/products/sneakers_white_red_1781942966692.png",
+        "/images/products/sneakers_black_gold_1781942957986.png"
+      ],
+      "variants": [
+        {
+          "id": "599a2c5a-668f-4362-b8cb-fef1aa3dd9ca",
+          "name": "Size",
+          "value": "40",
+          "price": 0
+        },
+        {
+          "id": "76a06529-6bcf-4ca5-8cfc-e8853e7283a1",
+          "name": "Size",
+          "value": "41",
+          "price": 0
+        },
+        {
+          "id": "42faa16c-b5e0-48f1-9e87-2178ceed9eee",
+          "name": "Size",
+          "value": "42",
+          "price": 0
+        },
+        {
+          "id": "892db4a2-13ef-4a96-b2c5-6a75adc6ee6f",
+          "name": "Size",
+          "value": "43",
+          "price": 0
+        },
+        {
+          "id": "7cae44d3-c952-4917-befa-848fe2312b54",
+          "name": "Size",
+          "value": "44",
+          "price": 0
+        }
+      ],
+      "stock": 55,
+      "sku": "KTU-NEW-026",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 56,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "7eff6ed0-2f96-44fb-8c25-87bf6e0debc1",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "fc514257-0821-4662-9e28-c14418b91ddc",
+      "title": "African Print Ankara Wrap Skirt, Handmade Wax Cotton",
+      "slug": "african-print-ankara-wrap-skirt-handmade-wax-cotton-0debc1",
+      "description": "African Print Ankara Wrap Skirt, Handmade Wax Cotton. Premium quality apparel with a comfortable modern fit.",
+      "price": 160,
+      "compareAtPrice": 210,
+      "images": [
+        "/images/products/ankara_skirt_1781943677983.png",
+        "/images/products/batakari_1781943721627.png",
+        "/images/products/beaded_necklace_1781943657144.png"
+      ],
+      "variants": [
+        {
+          "id": "d3a63832-c168-4968-a740-499ad6568efc",
+          "name": "Size",
+          "value": "S",
+          "price": 0
+        },
+        {
+          "id": "811563b9-47cb-4537-92bb-de266ee46221",
+          "name": "Size",
+          "value": "M",
+          "price": 0
+        },
+        {
+          "id": "d6a09285-0ad9-4dc2-96d3-2166734599cb",
+          "name": "Size",
+          "value": "L",
+          "price": 0
+        },
+        {
+          "id": "a62d078c-0a63-4b6c-a1bc-15a3ba5fd4de",
+          "name": "Size",
+          "value": "XL",
+          "price": 0
+        }
+      ],
+      "stock": 72,
+      "sku": "KTU-NEW-027",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 14,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "29c4a7d0-722a-447c-93fd-30dccd4ce485",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "d3d6606e-0df0-4ff0-8e9b-027beddad8ed",
+      "title": "Nordic Ceramic Table Lamp, Warm Dimmable Ambient Light",
+      "slug": "nordic-ceramic-table-lamp-warm-dimmable-ambient-light-4ce485",
+      "description": "Nordic Ceramic Table Lamp, Warm Dimmable Ambient Light. Stylish home and living essential for everyday comfort.",
+      "price": 65,
+      "compareAtPrice": 90,
+      "images": [
+        "/images/products/lamp_warm.png",
+        "/images/products/lamp_daylight.png",
+        "/images/products/lamp_sunset.png"
+      ],
+      "variants": [
+        {
+          "id": "2db651b0-bfab-47b2-8f35-1c0e4aaeacd4",
+          "name": "Light Mode",
+          "value": "Warm Ambient",
+          "price": 0
+        },
+        {
+          "id": "6a6d5aa7-d8c7-46a7-abb8-f38744c15513",
+          "name": "Light Mode",
+          "value": "Cool Daylight",
+          "price": 0
+        },
+        {
+          "id": "3cbcf2db-a09c-47d0-afdc-f428bd304556",
+          "name": "Light Mode",
+          "value": "Sunset RGB",
+          "price": 0
+        }
+      ],
+      "stock": 89,
+      "sku": "KTU-NEW-028",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 27,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "dd8317b4-f60f-487e-acba-9deae552b15f",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "d3d6606e-0df0-4ff0-8e9b-027beddad8ed",
+      "title": "Minimalist LED Desk Lamp with Touch Dimming and Adjustable Arm",
+      "slug": "minimalist-led-desk-lamp-with-touch-dimming-and-adjustable-a-52b15f",
+      "description": "Minimalist LED Desk Lamp with Touch Dimming and Adjustable Arm. Stylish home and living essential for everyday comfort.",
+      "price": 125,
+      "compareAtPrice": 165,
+      "images": [
+        "/images/products/desk_lamp.png",
+        "/images/products/desk_lamp_black.png",
+        "/images/products/desk_lamp_feature1.png"
+      ],
+      "variants": [
+        {
+          "id": "00288b2e-5f20-48e6-bace-b375e31af1a6",
+          "name": "Finish",
+          "value": "Brushed Brass",
+          "price": 0
+        },
+        {
+          "id": "8154ac9a-42cd-4bee-a1c7-238949a6e16a",
+          "name": "Finish",
+          "value": "Matte Black",
+          "price": 0
+        }
+      ],
+      "stock": 106,
+      "sku": "KTU-NEW-029",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 40,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "22eb65e1-fdb5-4047-8bf9-1ec60f10e4c4",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "d3d6606e-0df0-4ff0-8e9b-027beddad8ed",
+      "title": "Ergonomic Mesh Office Chair with Adjustable Lumbar and Armrests",
+      "slug": "ergonomic-mesh-office-chair-with-adjustable-lumbar-and-armre-10e4c4",
+      "description": "Ergonomic Mesh Office Chair with Adjustable Lumbar and Armrests. Stylish home and living essential for everyday comfort.",
+      "price": 349,
+      "compareAtPrice": 499,
+      "images": [
+        "/images/products/office_chair.png",
+        "/images/products/chair_feature1.png",
+        "/images/products/chair_grey.png"
+      ],
+      "variants": [
+        {
+          "id": "882a5557-dd1a-4b60-9fea-ae06c7f565bd",
+          "name": "Colour",
+          "value": "Black",
+          "price": 0
+        },
+        {
+          "id": "cbc8af0e-c949-4f15-955b-eca885702d44",
+          "name": "Colour",
+          "value": "Grey",
+          "price": 0
+        },
+        {
+          "id": "65ca0425-2e45-4e02-a8c6-aeadf600631b",
+          "name": "Add-on",
+          "value": "None",
+          "price": 0
+        },
+        {
+          "id": "03473355-89c1-4d66-b054-73667e31a4ad",
+          "name": "Add-on",
+          "value": "Headrest",
+          "price": 0
+        }
+      ],
+      "stock": 123,
+      "sku": "KTU-NEW-030",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 53,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "47b08a5d-1322-4a2d-86a8-9655c89ba4de",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "d3d6606e-0df0-4ff0-8e9b-027beddad8ed",
+      "title": "Handcrafted Clay Vase, Terracotta Finish, Living Room Decor",
+      "slug": "handcrafted-clay-vase-terracotta-finish-living-room-decor-9ba4de",
+      "description": "Handcrafted Clay Vase, Terracotta Finish, Living Room Decor. Stylish home and living essential for everyday comfort.",
+      "price": 85,
+      "compareAtPrice": 120,
+      "images": [
+        "/images/products/clay_vase_1781943685864.png",
+        "/images/products/home_1.png"
+      ],
+      "variants": [],
+      "stock": 140,
+      "sku": "KTU-NEW-031",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 11,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "a31a334a-2cca-44ff-a340-0396886f875b",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "d3d6606e-0df0-4ff0-8e9b-027beddad8ed",
+      "title": "Modern Round Centre Table, Solid Wood, Walnut Finish",
+      "slug": "modern-round-centre-table-solid-wood-walnut-finish-6f875b",
+      "description": "Modern Round Centre Table, Solid Wood, Walnut Finish. Stylish home and living essential for everyday comfort.",
+      "price": 420,
+      "compareAtPrice": 560,
+      "images": [
+        "/images/products/center_table_1781943713080.png",
+        "/images/products/home_2.png"
+      ],
+      "variants": [
+        {
+          "id": "026108d6-ae45-41cd-a261-b6539a79a093",
+          "name": "Finish",
+          "value": "Natural Wood",
+          "price": 0
+        },
+        {
+          "id": "14f0cfd1-6ee3-46a7-a34e-7e6c4343dae8",
+          "name": "Finish",
+          "value": "Dark Walnut",
+          "price": 0
+        }
+      ],
+      "stock": 27,
+      "sku": "KTU-NEW-032",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 24,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "c04757f2-c36f-4d40-8dfd-31334b43fa90",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "d3d6606e-0df0-4ff0-8e9b-027beddad8ed",
+      "title": "Non-Slip Eco-Friendly Yoga Mat, 6mm, Deep Ocean Blue",
+      "slug": "non-slip-eco-friendly-yoga-mat-6mm-deep-ocean-blue-43fa90",
+      "description": "Non-Slip Eco-Friendly Yoga Mat, 6mm, Deep Ocean Blue. Stylish home and living essential for everyday comfort.",
+      "price": 75,
+      "compareAtPrice": 110,
+      "images": [
+        "/images/products/home_1.png",
+        "/images/products/home_2.png"
+      ],
+      "variants": [
+        {
+          "id": "7861fdb6-b007-40be-9e8f-ab57e8bca891",
+          "name": "Colour",
+          "value": "Ocean Blue",
+          "price": 0
+        },
+        {
+          "id": "e2beec5f-513b-41af-9164-062c7f74fa9d",
+          "name": "Colour",
+          "value": "Forest Green",
+          "price": 0
+        },
+        {
+          "id": "04dfc1dc-5361-40aa-8aa7-98428ea0ab3c",
+          "name": "Thickness",
+          "value": "6mm",
+          "price": 0
+        },
+        {
+          "id": "2530199e-2785-4a9a-abe4-ac344525d860",
+          "name": "Thickness",
+          "value": "8mm",
+          "price": 0
+        }
+      ],
+      "stock": 44,
+      "sku": "KTU-NEW-033",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 37,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "18618071-d5a6-4310-a9e5-ac2e33757ccb",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "d3d6606e-0df0-4ff0-8e9b-027beddad8ed",
+      "title": "Ceramic Dinner Plate Set, 12-Piece, Microwave Safe",
+      "slug": "ceramic-dinner-plate-set-12-piece-microwave-safe-757ccb",
+      "description": "Ceramic Dinner Plate Set, 12-Piece, Microwave Safe. Stylish home and living essential for everyday comfort.",
+      "price": 180,
+      "compareAtPrice": 240,
+      "images": [
+        "/images/products/clay_vase_1781943685864.png",
+        "/images/products/home_1.png"
+      ],
+      "variants": [],
+      "stock": 61,
+      "sku": "KTU-NEW-034",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 50,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "92c15047-5942-4e54-b8d8-99531314285b",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "d3d6606e-0df0-4ff0-8e9b-027beddad8ed",
+      "title": "Stainless Steel 2L Electric Kettle with Auto Shut-Off",
+      "slug": "stainless-steel-2l-electric-kettle-with-auto-shut-off-14285b",
+      "description": "Stainless Steel 2L Electric Kettle with Auto Shut-Off. Stylish home and living essential for everyday comfort.",
+      "price": 130,
+      "compareAtPrice": 175,
+      "images": [
+        "/images/products/home_2.png",
+        "/images/products/home_1.png"
+      ],
+      "variants": [],
+      "stock": 78,
+      "sku": "KTU-NEW-035",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 8,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "168d7505-7d4b-4827-8191-e849224e4a4d",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "d3d6606e-0df0-4ff0-8e9b-027beddad8ed",
+      "title": "Woven Storage Basket Set, 3 Pieces, Natural Fibre",
+      "slug": "woven-storage-basket-set-3-pieces-natural-fibre-4e4a4d",
+      "description": "Woven Storage Basket Set, 3 Pieces, Natural Fibre. Stylish home and living essential for everyday comfort.",
+      "price": 95,
+      "compareAtPrice": 130,
+      "images": [
+        "/images/products/bamboo_rack_1781942977509.png",
+        "/images/products/home_2.png"
+      ],
+      "variants": [],
+      "stock": 95,
+      "sku": "KTU-NEW-036",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 21,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "6fd2b844-302d-4a89-a9ce-d260427a98aa",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "d3d6606e-0df0-4ff0-8e9b-027beddad8ed",
+      "title": "Blackout Window Curtains, Thermal Insulated, Pair",
+      "slug": "blackout-window-curtains-thermal-insulated-pair-7a98aa",
+      "description": "Blackout Window Curtains, Thermal Insulated, Pair. Stylish home and living essential for everyday comfort.",
+      "price": 145,
+      "compareAtPrice": 195,
+      "images": [
+        "/images/products/home_1.png",
+        "/images/products/home_2.png"
+      ],
+      "variants": [
+        {
+          "id": "d37e6b96-9801-43bf-a5e3-f702ddc50b1f",
+          "name": "Size",
+          "value": "1.4m x 2.4m",
+          "price": 0
+        },
+        {
+          "id": "162d28c4-ce40-4c22-bb33-5fcadbe24c72",
+          "name": "Size",
+          "value": "2.0m x 2.4m",
+          "price": 0
+        },
+        {
+          "id": "552caa51-5032-4aa4-bdab-a71bbac26ddc",
+          "name": "Colour",
+          "value": "Charcoal",
+          "price": 0
+        },
+        {
+          "id": "c92b3614-e794-4647-a45b-9d782c2d896e",
+          "name": "Colour",
+          "value": "Beige",
+          "price": 0
+        }
+      ],
+      "stock": 112,
+      "sku": "KTU-NEW-037",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 34,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "972bdbf7-f9df-45a8-8c16-35692433c07c",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "6b2354b1-3a96-4dc9-bbad-8fde13131fb9",
+      "title": "Tertiary Engineering Mathematics Volume 2, Calculus and Linear Algebra",
+      "slug": "tertiary-engineering-mathematics-volume-2-calculus-and-linea-33c07c",
+      "description": "Tertiary Engineering Mathematics Volume 2, Calculus and Linear Algebra. Course-relevant study material to help you ace your exams.",
+      "price": 75,
+      "compareAtPrice": 95,
+      "images": [
+        "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [
+        {
+          "id": "f8d9dbb1-5008-4f91-81ea-43d562b691d6",
+          "name": "Format",
+          "value": "Paperback",
+          "price": 0
+        },
+        {
+          "id": "47f1f572-8ddd-4dfc-bcc7-d863f4276c9f",
+          "name": "Format",
+          "value": "Hardcover",
+          "price": 0
+        }
+      ],
+      "stock": 129,
+      "sku": "KTU-NEW-038",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 47,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "29d044d9-8d7e-4d5e-9e3d-04bbdcf4f44b",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "6b2354b1-3a96-4dc9-bbad-8fde13131fb9",
+      "title": "Casio FX-991EX ClassWiz Scientific Calculator, 552 Functions",
+      "slug": "casio-fx-991ex-classwiz-scientific-calculator-552-functions-f4f44b",
+      "description": "Casio FX-991EX ClassWiz Scientific Calculator, 552 Functions. Course-relevant study material to help you ace your exams.",
+      "price": 160,
+      "compareAtPrice": 190,
+      "images": [
+        "/images/products/calculator_fx991ex_1781943668022.png",
+        "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [
+        {
+          "id": "b5488241-e205-4f3c-b6dd-6a7118d18e87",
+          "name": "Package",
+          "value": "Calculator Only",
+          "price": 0
+        },
+        {
+          "id": "6120f32a-4c2d-4bc3-bc5a-70fbd679a658",
+          "name": "Package",
+          "value": "With Hard Case",
+          "price": 0
+        }
+      ],
+      "stock": 146,
+      "sku": "KTU-NEW-039",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 60,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "38566cce-b7a7-4183-91c3-c25dc963faa3",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "6b2354b1-3a96-4dc9-bbad-8fde13131fb9",
+      "title": "Introduction to Financial Accounting, University Edition",
+      "slug": "introduction-to-financial-accounting-university-edition-63faa3",
+      "description": "Introduction to Financial Accounting, University Edition. Course-relevant study material to help you ace your exams.",
+      "price": 90,
+      "compareAtPrice": 120,
+      "images": [
+        "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [],
+      "stock": 33,
+      "sku": "KTU-NEW-040",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 18,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "3b050f24-9411-41b3-bf83-6c955be4f157",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "6b2354b1-3a96-4dc9-bbad-8fde13131fb9",
+      "title": "Principles of Microeconomics Textbook, 3rd Edition",
+      "slug": "principles-of-microeconomics-textbook-3rd-edition-e4f157",
+      "description": "Principles of Microeconomics Textbook, 3rd Edition. Course-relevant study material to help you ace your exams.",
+      "price": 85,
+      "compareAtPrice": 110,
+      "images": [
+        "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [],
+      "stock": 50,
+      "sku": "KTU-NEW-041",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 31,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "bf78eb8d-0cc4-499e-a2b4-cff9e1ca0ccf",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "6b2354b1-3a96-4dc9-bbad-8fde13131fb9",
+      "title": "Organic Chemistry Fundamentals Study Guide",
+      "slug": "organic-chemistry-fundamentals-study-guide-ca0ccf",
+      "description": "Organic Chemistry Fundamentals Study Guide. Course-relevant study material to help you ace your exams.",
+      "price": 95,
+      "compareAtPrice": 130,
+      "images": [
+        "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80",
+        "/images/products/stationery_1.png"
+      ],
+      "variants": [],
+      "stock": 67,
+      "sku": "KTU-NEW-042",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 44,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "f70fb413-b9d7-47b5-a537-9dab426101c1",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "6b2354b1-3a96-4dc9-bbad-8fde13131fb9",
+      "title": "Fluid Mechanics Solved Past Questions and Answers",
+      "slug": "fluid-mechanics-solved-past-questions-and-answers-6101c1",
+      "description": "Fluid Mechanics Solved Past Questions and Answers. Course-relevant study material to help you ace your exams.",
+      "price": 60,
+      "compareAtPrice": 80,
+      "images": [
+        "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80",
+        "/images/products/stationery_1.png"
+      ],
+      "variants": [],
+      "stock": 84,
+      "sku": "KTU-NEW-043",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 57,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "9345a014-fb6d-4deb-ac15-e6f5485b1670",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "6b2354b1-3a96-4dc9-bbad-8fde13131fb9",
+      "title": "Programming with Python, Practical Campus Guide",
+      "slug": "programming-with-python-practical-campus-guide-5b1670",
+      "description": "Programming with Python, Practical Campus Guide. Course-relevant study material to help you ace your exams.",
+      "price": 110,
+      "compareAtPrice": 145,
+      "images": [
+        "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [],
+      "stock": 101,
+      "sku": "KTU-NEW-044",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 15,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "a9a3b209-8e42-40e0-8752-857b14b8e3ba",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "6b2354b1-3a96-4dc9-bbad-8fde13131fb9",
+      "title": "Human Anatomy and Physiology Revision Notes",
+      "slug": "human-anatomy-and-physiology-revision-notes-b8e3ba",
+      "description": "Human Anatomy and Physiology Revision Notes. Course-relevant study material to help you ace your exams.",
+      "price": 70,
+      "compareAtPrice": 95,
+      "images": [
+        "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [],
+      "stock": 118,
+      "sku": "KTU-NEW-045",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 28,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "b22a607e-5a0b-490a-973e-98236ee74d82",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "3d70214a-e074-4685-8dda-ad84409c6ebc",
+      "title": "Fresh Ghanaian Jollof Rice with Grilled Chicken and Plantain",
+      "slug": "fresh-ghanaian-jollof-rice-with-grilled-chicken-and-plantain-e74d82",
+      "description": "Fresh Ghanaian Jollof Rice with Grilled Chicken and Plantain. Freshly prepared and ready for quick campus delivery.",
+      "price": 35,
+      "compareAtPrice": 45,
+      "images": [
+        "/images/products/ghanaian_jollof_chicken_combo_1.jpg",
+        "/images/products/ghanaian_jollof_chicken_combo_2.jpg"
+      ],
+      "variants": [
+        {
+          "id": "4ba0802e-97d2-4dac-b669-c6027ee18a8b",
+          "name": "Portion",
+          "value": "Regular Plate",
+          "price": 0
+        },
+        {
+          "id": "27d51435-179b-4907-a353-1cf0e1000bfc",
+          "name": "Portion",
+          "value": "Jumbo Party Pack",
+          "price": 0
+        }
+      ],
+      "stock": 135,
+      "sku": "KTU-NEW-046",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 41,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "1f820f97-cff9-45f7-befb-c88f00b12cb2",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "3d70214a-e074-4685-8dda-ad84409c6ebc",
+      "title": "Assorted Gourmet Doughnuts Box, 6-Pack",
+      "slug": "assorted-gourmet-doughnuts-box-6-pack-b12cb2",
+      "description": "Assorted Gourmet Doughnuts Box, 6-Pack. Freshly prepared and ready for quick campus delivery.",
+      "price": 40,
+      "compareAtPrice": 50,
+      "images": [
+        "/uploads/doughnuts_box.png",
+        "/uploads/doughnuts_deluxe.png"
+      ],
+      "variants": [
+        {
+          "id": "c216c19a-1139-49a4-8a5f-cde028fe0adc",
+          "name": "Flavour",
+          "value": "Classic Glazed",
+          "price": 0
+        },
+        {
+          "id": "7c54383e-08f8-4818-bf24-c20d4efd2dfe",
+          "name": "Flavour",
+          "value": "Triple Chocolate Deluxe",
+          "price": 0
+        }
+      ],
+      "stock": 22,
+      "sku": "KTU-NEW-047",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 54,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "d645297e-09d1-4530-83a2-cc302a32bf36",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "3d70214a-e074-4685-8dda-ad84409c6ebc",
+      "title": "Waakye Special with Egg, Wele and Shito",
+      "slug": "waakye-special-with-egg-wele-and-shito-32bf36",
+      "description": "Waakye Special with Egg, Wele and Shito. Freshly prepared and ready for quick campus delivery.",
+      "price": 30,
+      "compareAtPrice": 40,
+      "images": [
+        "/images/products/ghanaian_jollof_chicken_combo_1.jpg",
+        "/images/products/ghanaian_jollof_chicken_combo_2.jpg"
+      ],
+      "variants": [],
+      "stock": 39,
+      "sku": "KTU-NEW-048",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 12,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "209b6f94-9c3b-4e16-8063-e02e60949249",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "3d70214a-e074-4685-8dda-ad84409c6ebc",
+      "title": "Fried Rice with Chicken and Salad Combo",
+      "slug": "fried-rice-with-chicken-and-salad-combo-949249",
+      "description": "Fried Rice with Chicken and Salad Combo. Freshly prepared and ready for quick campus delivery.",
+      "price": 38,
+      "compareAtPrice": 48,
+      "images": [
+        "/images/products/ghanaian_jollof_chicken_combo_2.jpg",
+        "/images/products/ghanaian_jollof_chicken_combo_1.jpg"
+      ],
+      "variants": [],
+      "stock": 56,
+      "sku": "KTU-NEW-049",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 25,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "6a6cd2a7-4680-45ba-ab6e-f463db05ec3a",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "3d70214a-e074-4685-8dda-ad84409c6ebc",
+      "title": "Ghanaian Meat Pie Pack of 5, Freshly Baked",
+      "slug": "ghanaian-meat-pie-pack-of-5-freshly-baked-05ec3a",
+      "description": "Ghanaian Meat Pie Pack of 5, Freshly Baked. Freshly prepared and ready for quick campus delivery.",
+      "price": 25,
+      "compareAtPrice": 35,
+      "images": [
+        "/uploads/doughnuts_box.png",
+        "/uploads/doughnuts_deluxe.png"
+      ],
+      "variants": [],
+      "stock": 73,
+      "sku": "KTU-NEW-050",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 38,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "c0ac3151-f7ff-4bd4-b1ec-ef9284acc2ef",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "3d70214a-e074-4685-8dda-ad84409c6ebc",
+      "title": "Premium Dark Roast Coffee Beans, 500g",
+      "slug": "premium-dark-roast-coffee-beans-500g-acc2ef",
+      "description": "Premium Dark Roast Coffee Beans, 500g. Freshly prepared and ready for quick campus delivery.",
+      "price": 85,
+      "compareAtPrice": 110,
+      "images": [
+        "/images/products/grocery_coffee_main.png",
+        "/images/products/grocery_olive_oil_main.png"
+      ],
+      "variants": [
+        {
+          "id": "35b33e39-ed9c-4f95-baf5-2d687998eda6",
+          "name": "Grind",
+          "value": "Whole Bean",
+          "price": 0
+        },
+        {
+          "id": "33b0fb73-0129-4824-a098-99d8716c9ef3",
+          "name": "Grind",
+          "value": "Ground",
+          "price": 0
+        }
+      ],
+      "stock": 90,
+      "sku": "KTU-NEW-051",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 51,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "7567ba07-a26d-47eb-a5ec-75563d0e25b3",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "3d70214a-e074-4685-8dda-ad84409c6ebc",
+      "title": "Pure Natural Clover Honey, 1 Litre Jar",
+      "slug": "pure-natural-clover-honey-1-litre-jar-0e25b3",
+      "description": "Pure Natural Clover Honey, 1 Litre Jar. Freshly prepared and ready for quick campus delivery.",
+      "price": 70,
+      "compareAtPrice": 90,
+      "images": [
+        "/images/products/grocery_honey_main.png",
+        "/images/products/grocery_salt_main.png"
+      ],
+      "variants": [],
+      "stock": 107,
+      "sku": "KTU-NEW-052",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 9,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "e283269b-1794-445e-aeae-d7321c388143",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "3d70214a-e074-4685-8dda-ad84409c6ebc",
+      "title": "Ekumfi Fresh Pineapple Juice, Pack of 6",
+      "slug": "ekumfi-fresh-pineapple-juice-pack-of-6-388143",
+      "description": "Ekumfi Fresh Pineapple Juice, Pack of 6. Freshly prepared and ready for quick campus delivery.",
+      "price": 45,
+      "compareAtPrice": 60,
+      "images": [
+        "/images/products/grocery_vinegar_main.png",
+        "/images/products/grocery_olive_oil_main.png"
+      ],
+      "variants": [],
+      "stock": 124,
+      "sku": "KTU-NEW-053",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 22,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "8117c8f5-7a8f-420c-9b39-84e14837f8b9",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "13a984ac-5d17-4536-ad93-92ee184da8e5",
+      "title": "Express Student Laundry and Ironing, 10KG Load",
+      "slug": "express-student-laundry-and-ironing-10kg-load-37f8b9",
+      "description": "Express Student Laundry and Ironing, 10KG Load. Reliable student service delivered right to your hostel.",
+      "price": 50,
+      "compareAtPrice": 65,
+      "images": [
+        "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [
+        {
+          "id": "bc598217-97c1-44f3-9903-d60377ed202f",
+          "name": "Tier",
+          "value": "Standard Wash and Fold",
+          "price": 0
+        },
+        {
+          "id": "bcf18c7a-0ba1-4b82-aa0a-525dd87dac04",
+          "name": "Tier",
+          "value": "Express Dry Clean and Iron",
+          "price": 0
+        }
+      ],
+      "stock": 141,
+      "sku": "KTU-NEW-054",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 35,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "9cf93f17-c599-44bd-901e-728f3e487904",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "13a984ac-5d17-4536-ad93-92ee184da8e5",
+      "title": "A4 Assignment Printing and Binding, Per 50 Pages",
+      "slug": "a4-assignment-printing-and-binding-per-50-pages-487904",
+      "description": "A4 Assignment Printing and Binding, Per 50 Pages. Reliable student service delivered right to your hostel.",
+      "price": 20,
+      "compareAtPrice": 25,
+      "images": [
+        "/images/products/stationery_2.png",
+        "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [
+        {
+          "id": "817cf014-907b-4c18-9330-ea67a3ed1929",
+          "name": "Binding",
+          "value": "Spiral",
+          "price": 0
+        },
+        {
+          "id": "b38a8fca-9c1e-4ce1-84a8-9d57a28f0271",
+          "name": "Binding",
+          "value": "Comb",
+          "price": 0
+        },
+        {
+          "id": "98c33d5a-4845-412c-a0f7-8eeace649602",
+          "name": "Binding",
+          "value": "Stapled",
+          "price": 0
+        }
+      ],
+      "stock": 28,
+      "sku": "KTU-NEW-055",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 48,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "0fa10131-278f-4719-a484-12b5a3c633d5",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "13a984ac-5d17-4536-ad93-92ee184da8e5",
+      "title": "One-on-One Calculus Tutoring Session, 2 Hours",
+      "slug": "one-on-one-calculus-tutoring-session-2-hours-c633d5",
+      "description": "One-on-One Calculus Tutoring Session, 2 Hours. Reliable student service delivered right to your hostel.",
+      "price": 120,
+      "compareAtPrice": 150,
+      "images": [
+        "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [],
+      "stock": 45,
+      "sku": "KTU-NEW-056",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 6,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "aff10bb5-a176-4ca9-9d44-f0081e4789a3",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "13a984ac-5d17-4536-ad93-92ee184da8e5",
+      "title": "CV Writing and LinkedIn Profile Optimisation Service",
+      "slug": "cv-writing-and-linkedin-profile-optimisation-service-4789a3",
+      "description": "CV Writing and LinkedIn Profile Optimisation Service. Reliable student service delivered right to your hostel.",
+      "price": 100,
+      "compareAtPrice": 140,
+      "images": [
+        "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80",
+        "/images/products/stationery_2.png"
+      ],
+      "variants": [],
+      "stock": 62,
+      "sku": "KTU-NEW-057",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 19,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "eaf7df95-cf89-4fdc-b2b5-d2f30d7f271a",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "13a984ac-5d17-4536-ad93-92ee184da8e5",
+      "title": "Hostel Room Deep Cleaning Service, Single Session",
+      "slug": "hostel-room-deep-cleaning-service-single-session-7f271a",
+      "description": "Hostel Room Deep Cleaning Service, Single Session. Reliable student service delivered right to your hostel.",
+      "price": 90,
+      "compareAtPrice": 120,
+      "images": [
+        "https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [],
+      "stock": 79,
+      "sku": "KTU-NEW-058",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 32,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "86165c35-e531-4ac7-ba75-283406724198",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "13a984ac-5d17-4536-ad93-92ee184da8e5",
+      "title": "Project Typing and Formatting Service, Per Chapter",
+      "slug": "project-typing-and-formatting-service-per-chapter-724198",
+      "description": "Project Typing and Formatting Service, Per Chapter. Reliable student service delivered right to your hostel.",
+      "price": 60,
+      "compareAtPrice": 80,
+      "images": [
+        "/images/products/stationery_2.png",
+        "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [],
+      "stock": 96,
+      "sku": "KTU-NEW-059",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 45,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "ab805135-fb42-48af-9f2e-334fe2594e54",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "db79adc7-3dc4-4606-941a-d1bfd7a615aa",
+      "title": "Adjustable Dumbbell Set with Barbell Connector, 20KG",
+      "slug": "adjustable-dumbbell-set-with-barbell-connector-20kg-594e54",
+      "description": "Adjustable Dumbbell Set with Barbell Connector, 20KG. Durable fitness gear built for daily training.",
+      "price": 260,
+      "compareAtPrice": 340,
+      "images": [
+        "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [
+        {
+          "id": "e6a0ae89-fad9-427d-a663-62c6d8819896",
+          "name": "Weight",
+          "value": "15KG Set",
+          "price": 0
+        },
+        {
+          "id": "b224b409-4154-48ed-851f-8e5932ef4c0c",
+          "name": "Weight",
+          "value": "20KG Set plus Bar",
+          "price": 0
+        }
+      ],
+      "stock": 113,
+      "sku": "KTU-NEW-060",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 58,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "8610afb9-0dc3-457e-a18a-9b10a66926d9",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "db79adc7-3dc4-4606-941a-d1bfd7a615aa",
+      "title": "Resistance Band Set, 5 Levels, Home Workout Kit",
+      "slug": "resistance-band-set-5-levels-home-workout-kit-6926d9",
+      "description": "Resistance Band Set, 5 Levels, Home Workout Kit. Durable fitness gear built for daily training.",
+      "price": 85,
+      "compareAtPrice": 115,
+      "images": [
+        "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [],
+      "stock": 130,
+      "sku": "KTU-NEW-061",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 16,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "9bdf5bac-2f97-485f-973f-cd15a6678355",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "db79adc7-3dc4-4606-941a-d1bfd7a615aa",
+      "title": "Professional Football, Size 5, Match Quality",
+      "slug": "professional-football-size-5-match-quality-678355",
+      "description": "Professional Football, Size 5, Match Quality. Durable fitness gear built for daily training.",
+      "price": 95,
+      "compareAtPrice": 130,
+      "images": [
+        "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [],
+      "stock": 147,
+      "sku": "KTU-NEW-062",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 29,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "4a413a84-1c0e-4626-ac0d-42d92a6e116e",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "db79adc7-3dc4-4606-941a-d1bfd7a615aa",
+      "title": "Insulated Stainless Steel Sports Water Bottle, 1L",
+      "slug": "insulated-stainless-steel-sports-water-bottle-1l-6e116e",
+      "description": "Insulated Stainless Steel Sports Water Bottle, 1L. Durable fitness gear built for daily training.",
+      "price": 65,
+      "compareAtPrice": 90,
+      "images": [
+        "/images/products/yoga_mat.png",
+        "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [
+        {
+          "id": "1924a166-00cb-4ed1-b5f1-5d4b29f4568a",
+          "name": "Colour",
+          "value": "Matte Black",
+          "price": 0
+        },
+        {
+          "id": "4cab2d7e-5cf2-424b-9927-d3035d09e726",
+          "name": "Colour",
+          "value": "Steel",
+          "price": 0
+        },
+        {
+          "id": "28f70a32-56e7-4999-b4b1-b16b408eff3c",
+          "name": "Colour",
+          "value": "Teal",
+          "price": 0
+        }
+      ],
+      "stock": 34,
+      "sku": "KTU-NEW-063",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 42,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "4914a4fc-82ce-44c7-961f-eebcda6be327",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "db79adc7-3dc4-4606-941a-d1bfd7a615aa",
+      "title": "Speed Skipping Rope with Ball Bearings",
+      "slug": "speed-skipping-rope-with-ball-bearings-6be327",
+      "description": "Speed Skipping Rope with Ball Bearings. Durable fitness gear built for daily training.",
+      "price": 45,
+      "compareAtPrice": 60,
+      "images": [
+        "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80",
+        "/images/products/yoga_mat.png"
+      ],
+      "variants": [],
+      "stock": 51,
+      "sku": "KTU-NEW-064",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 55,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "47fbefab-026c-45b9-9924-fd87582a385b",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "db79adc7-3dc4-4606-941a-d1bfd7a615aa",
+      "title": "Compression Sports Leggings, Moisture Wicking",
+      "slug": "compression-sports-leggings-moisture-wicking-2a385b",
+      "description": "Compression Sports Leggings, Moisture Wicking. Durable fitness gear built for daily training.",
+      "price": 110,
+      "compareAtPrice": 150,
+      "images": [
+        "/images/products/yoga_mat.png",
+        "/images/products/yoga_mat_green.png"
+      ],
+      "variants": [
+        {
+          "id": "f0f7fe9b-214a-4a49-ae7c-17caa9348fd9",
+          "name": "Size",
+          "value": "S",
+          "price": 0
+        },
+        {
+          "id": "51dfbeaf-e697-4422-96f3-6e8391d4a616",
+          "name": "Size",
+          "value": "M",
+          "price": 0
+        },
+        {
+          "id": "a0742ef3-5d46-49cc-aff9-679650438293",
+          "name": "Size",
+          "value": "L",
+          "price": 0
+        },
+        {
+          "id": "83229512-8597-451d-99f2-64e2c9b0f385",
+          "name": "Size",
+          "value": "XL",
+          "price": 0
+        }
+      ],
+      "stock": 68,
+      "sku": "KTU-NEW-065",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 13,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "8a2e545d-9a9a-4999-a862-a9fdf61bf769",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "db79adc7-3dc4-4606-941a-d1bfd7a615aa",
+      "title": "Adjustable Ankle Weights Set, 2 x 2.5KG",
+      "slug": "adjustable-ankle-weights-set-2-x-25kg-1bf769",
+      "description": "Adjustable Ankle Weights Set, 2 x 2.5KG. Durable fitness gear built for daily training.",
+      "price": 90,
+      "compareAtPrice": 120,
+      "images": [
+        "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [],
+      "stock": 85,
+      "sku": "KTU-NEW-066",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 26,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "a9239d76-2fc6-48f1-aaf0-7bf89c6842a4",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "db79adc7-3dc4-4606-941a-d1bfd7a615aa",
+      "title": "Padded Boxing Gloves, 12oz, Training Grade",
+      "slug": "padded-boxing-gloves-12oz-training-grade-6842a4",
+      "description": "Padded Boxing Gloves, 12oz, Training Grade. Durable fitness gear built for daily training.",
+      "price": 175,
+      "compareAtPrice": 230,
+      "images": [
+        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [
+        {
+          "id": "7ac45f7e-ef64-449a-b93b-202ca734332e",
+          "name": "Size",
+          "value": "10oz",
+          "price": 0
+        },
+        {
+          "id": "0f7714ef-16e0-4808-9561-6c07d0ac9bae",
+          "name": "Size",
+          "value": "12oz",
+          "price": 0
+        },
+        {
+          "id": "7c31efe5-98f5-458e-8f98-a00460a78598",
+          "name": "Size",
+          "value": "14oz",
+          "price": 0
+        }
+      ],
+      "stock": 102,
+      "sku": "KTU-NEW-067",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 39,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "2cbb5e36-fdef-4a87-85d6-5c77c385def2",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "2b3638c3-c2c3-4507-a3be-b207fb7d178c",
+      "title": "Pure Organic Unrefined Ghanaian Shea Butter, 500g",
+      "slug": "pure-organic-unrefined-ghanaian-shea-butter-500g-85def2",
+      "description": "Pure Organic Unrefined Ghanaian Shea Butter, 500g. Gentle, effective personal care made with quality ingredients.",
+      "price": 45,
+      "compareAtPrice": 60,
+      "images": [
+        "/images/products/shea_vanilla.png",
+        "/images/products/shea_lavender.png"
+      ],
+      "variants": [
+        {
+          "id": "d0f40fa0-d6b3-4231-bf6c-a4c0bbb37278",
+          "name": "Blend",
+          "value": "Unscented Raw",
+          "price": 0
+        },
+        {
+          "id": "318dd1c0-098d-4c1d-a49f-cd8945f984ca",
+          "name": "Blend",
+          "value": "Vanilla",
+          "price": 0
+        },
+        {
+          "id": "39a80ec4-e6eb-4a02-9746-6a2d57027bf0",
+          "name": "Blend",
+          "value": "Lavender",
+          "price": 0
+        }
+      ],
+      "stock": 119,
+      "sku": "KTU-NEW-068",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 52,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "2edc2504-eb61-4995-b719-503987944b05",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "2b3638c3-c2c3-4507-a3be-b207fb7d178c",
+      "title": "Luxury Amber Perfume, Gold Cap Glass Bottle, 100ml",
+      "slug": "luxury-amber-perfume-gold-cap-glass-bottle-100ml-944b05",
+      "description": "Luxury Amber Perfume, Gold Cap Glass Bottle, 100ml. Gentle, effective personal care made with quality ingredients.",
+      "price": 185,
+      "compareAtPrice": 220,
+      "images": [
+        "/images/products/luxury_perfume.png",
+        "/images/products/perfume_pink.png",
+        "/images/products/perfume_feature1.png"
+      ],
+      "variants": [
+        {
+          "id": "1b106c18-1d87-4b36-a658-c6e400716288",
+          "name": "Size",
+          "value": "50ml",
+          "price": 0
+        },
+        {
+          "id": "c568ef39-f47c-4c32-948e-897098dfff5b",
+          "name": "Size",
+          "value": "100ml",
+          "price": 0
+        },
+        {
+          "id": "8d15beee-e1b9-4bb7-ad00-3540feed56c0",
+          "name": "Engraving",
+          "value": "None",
+          "price": 0
+        },
+        {
+          "id": "999f0d7b-72ac-468c-b0c1-ce2974b6cba3",
+          "name": "Engraving",
+          "value": "Custom Initials",
+          "price": 0
+        }
+      ],
+      "stock": 136,
+      "sku": "KTU-NEW-069",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 10,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "e94400ff-99bc-4876-9472-678fd08b178c",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "2b3638c3-c2c3-4507-a3be-b207fb7d178c",
+      "title": "Turmeric and Honey Body Scrub, 250g",
+      "slug": "turmeric-and-honey-body-scrub-250g-8b178c",
+      "description": "Turmeric and Honey Body Scrub, 250g. Gentle, effective personal care made with quality ingredients.",
+      "price": 55,
+      "compareAtPrice": 75,
+      "images": [
+        "/images/products/turmeric_scrub_1781943703125.png",
+        "/images/products/beauty_1.png"
+      ],
+      "variants": [],
+      "stock": 23,
+      "sku": "KTU-NEW-070",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 23,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "20e76be4-5fbc-4ce9-9fae-8a34c7934c84",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "2b3638c3-c2c3-4507-a3be-b207fb7d178c",
+      "title": "Vitamin C Brightening Face Serum, 30ml",
+      "slug": "vitamin-c-brightening-face-serum-30ml-934c84",
+      "description": "Vitamin C Brightening Face Serum, 30ml. Gentle, effective personal care made with quality ingredients.",
+      "price": 95,
+      "compareAtPrice": 130,
+      "images": [
+        "/images/products/beauty_1.png",
+        "/images/products/beauty_2.png"
+      ],
+      "variants": [],
+      "stock": 40,
+      "sku": "KTU-NEW-071",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 36,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "17f7f094-b62d-483b-99ee-588f34311a6e",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "2b3638c3-c2c3-4507-a3be-b207fb7d178c",
+      "title": "Aloe Vera Gentle Cleansing Face Wash, 150ml",
+      "slug": "aloe-vera-gentle-cleansing-face-wash-150ml-311a6e",
+      "description": "Aloe Vera Gentle Cleansing Face Wash, 150ml. Gentle, effective personal care made with quality ingredients.",
+      "price": 45,
+      "compareAtPrice": 62,
+      "images": [
+        "/images/products/beauty_2.png",
+        "/images/products/beauty_1.png"
+      ],
+      "variants": [],
+      "stock": 57,
+      "sku": "KTU-NEW-072",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 49,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "9df3864a-1cee-499a-af43-96d40eab2a16",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "2b3638c3-c2c3-4507-a3be-b207fb7d178c",
+      "title": "Argan Oil Hair Growth Treatment, 200ml",
+      "slug": "argan-oil-hair-growth-treatment-200ml-ab2a16",
+      "description": "Argan Oil Hair Growth Treatment, 200ml. Gentle, effective personal care made with quality ingredients.",
+      "price": 85,
+      "compareAtPrice": 115,
+      "images": [
+        "/images/products/beauty_1.png",
+        "/images/products/turmeric_scrub_1781943703125.png"
+      ],
+      "variants": [],
+      "stock": 74,
+      "sku": "KTU-NEW-073",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 7,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "0a1af390-abff-446a-bfbf-bcc1b9d77ece",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "2b3638c3-c2c3-4507-a3be-b207fb7d178c",
+      "title": "Natural Black Soap Bar Set, Pack of 4",
+      "slug": "natural-black-soap-bar-set-pack-of-4-d77ece",
+      "description": "Natural Black Soap Bar Set, Pack of 4. Gentle, effective personal care made with quality ingredients.",
+      "price": 40,
+      "compareAtPrice": 55,
+      "images": [
+        "/images/products/beauty_2.png",
+        "/images/products/shea_vanilla.png"
+      ],
+      "variants": [],
+      "stock": 91,
+      "sku": "KTU-NEW-074",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 20,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "90eff220-a86c-4651-8406-56d0f3bf2011",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "2b3638c3-c2c3-4507-a3be-b207fb7d178c",
+      "title": "Luxury Skincare Gift Set, 5-Piece",
+      "slug": "luxury-skincare-gift-set-5-piece-bf2011",
+      "description": "Luxury Skincare Gift Set, 5-Piece. Gentle, effective personal care made with quality ingredients.",
+      "price": 260,
+      "compareAtPrice": 350,
+      "images": [
+        "/images/products/perfume_feature1.png",
+        "/images/products/luxury_perfume.png",
+        "/images/products/beauty_1.png"
+      ],
+      "variants": [
+        {
+          "id": "e36c0e4b-7e39-4121-a7de-638c516388cb",
+          "name": "Set",
+          "value": "Classic",
+          "price": 0
+        },
+        {
+          "id": "69ebd2be-667a-4fa4-bd3f-5555fe2b1be1",
+          "name": "Set",
+          "value": "Deluxe",
+          "price": 0
+        }
+      ],
+      "stock": 108,
+      "sku": "KTU-NEW-075",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 33,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "138a18e0-a4e7-4476-9ce3-cfc248248595",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "0357b3a5-ea9c-4541-af69-11e52425b28d",
+      "title": "A4 Spiral Notebook Set, 5 Pack, 200 Pages Each",
+      "slug": "a4-spiral-notebook-set-5-pack-200-pages-each-248595",
+      "description": "A4 Spiral Notebook Set, 5 Pack, 200 Pages Each. Everyday stationery essential for students and professionals.",
+      "price": 60,
+      "compareAtPrice": 80,
+      "images": [
+        "/images/products/stationery_1.png",
+        "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [],
+      "stock": 125,
+      "sku": "KTU-NEW-076",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 46,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "ac17fc2b-bcbc-4b71-a3ae-0f7823eb3dd9",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "0357b3a5-ea9c-4541-af69-11e52425b28d",
+      "title": "Gel Pen Set, 10 Colours, Smooth Writing",
+      "slug": "gel-pen-set-10-colours-smooth-writing-eb3dd9",
+      "description": "Gel Pen Set, 10 Colours, Smooth Writing. Everyday stationery essential for students and professionals.",
+      "price": 35,
+      "compareAtPrice": 48,
+      "images": [
+        "/images/products/stationery_2.png",
+        "/categories/stationery.png"
+      ],
+      "variants": [],
+      "stock": 142,
+      "sku": "KTU-NEW-077",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 59,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "10ae96f9-79e9-4daf-a3bb-81c1fa2f449b",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "0357b3a5-ea9c-4541-af69-11e52425b28d",
+      "title": "Scientific Calculator Protective Hard Case",
+      "slug": "scientific-calculator-protective-hard-case-2f449b",
+      "description": "Scientific Calculator Protective Hard Case. Everyday stationery essential for students and professionals.",
+      "price": 45,
+      "compareAtPrice": 60,
+      "images": [
+        "/images/products/calculator_fx991ex_1781943668022.png",
+        "/images/products/stationery_1.png"
+      ],
+      "variants": [],
+      "stock": 29,
+      "sku": "KTU-NEW-078",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 17,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "b0467581-b202-4fa9-955a-d81ff151d73e",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "0357b3a5-ea9c-4541-af69-11e52425b28d",
+      "title": "Highlighter Marker Pack, 6 Assorted Colours",
+      "slug": "highlighter-marker-pack-6-assorted-colours-51d73e",
+      "description": "Highlighter Marker Pack, 6 Assorted Colours. Everyday stationery essential for students and professionals.",
+      "price": 30,
+      "compareAtPrice": 42,
+      "images": [
+        "/images/products/stationery_2.png",
+        "/images/products/stationery_1.png"
+      ],
+      "variants": [],
+      "stock": 46,
+      "sku": "KTU-NEW-079",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 30,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "3c8556aa-f32a-4283-a36a-2b8c66ef65e6",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "0357b3a5-ea9c-4541-af69-11e52425b28d",
+      "title": "A4 Document File Organiser with Dividers",
+      "slug": "a4-document-file-organiser-with-dividers-ef65e6",
+      "description": "A4 Document File Organiser with Dividers. Everyday stationery essential for students and professionals.",
+      "price": 45,
+      "compareAtPrice": 60,
+      "images": [
+        "/categories/stationery.png",
+        "/images/products/stationery_2.png"
+      ],
+      "variants": [],
+      "stock": 63,
+      "sku": "KTU-NEW-080",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 43,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "653110e3-7af3-41fa-b74d-15128f80c8e3",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "0357b3a5-ea9c-4541-af69-11e52425b28d",
+      "title": "Professional Sketching Pencil and Charcoal Set, 24 Piece",
+      "slug": "professional-sketching-pencil-and-charcoal-set-24-piece-80c8e3",
+      "description": "Professional Sketching Pencil and Charcoal Set, 24 Piece. Everyday stationery essential for students and professionals.",
+      "price": 85,
+      "compareAtPrice": 115,
+      "images": [
+        "/categories/stationery.png",
+        "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80"
+      ],
+      "variants": [],
+      "stock": 80,
+      "sku": "KTU-NEW-081",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 56,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "146d0483-f979-4b77-a27d-dfbf488aa324",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "0357b3a5-ea9c-4541-af69-11e52425b28d",
+      "title": "Sticky Notes and Index Tabs Bundle",
+      "slug": "sticky-notes-and-index-tabs-bundle-8aa324",
+      "description": "Sticky Notes and Index Tabs Bundle. Everyday stationery essential for students and professionals.",
+      "price": 28,
+      "compareAtPrice": 38,
+      "images": [
+        "/images/products/stationery_2.png",
+        "/categories/stationery.png"
+      ],
+      "variants": [],
+      "stock": 97,
+      "sku": "KTU-NEW-082",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 14,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "9643d452-1e02-47a9-808c-eaeda8e7536d",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "0357b3a5-ea9c-4541-af69-11e52425b28d",
+      "title": "Desk Organiser with Pen Holder and Drawers",
+      "slug": "desk-organiser-with-pen-holder-and-drawers-e7536d",
+      "description": "Desk Organiser with Pen Holder and Drawers. Everyday stationery essential for students and professionals.",
+      "price": 75,
+      "compareAtPrice": 100,
+      "images": [
+        "/categories/stationery.png",
+        "/images/products/stationery_1.png"
+      ],
+      "variants": [],
+      "stock": 114,
+      "sku": "KTU-NEW-083",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 27,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "7c32de35-6316-4296-8bc9-e8dd00794fc6",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "addb294a-dd01-4d53-b305-8c0ccd3a4528",
+      "title": "Samsung Galaxy A54 5G, 128GB, Graphite",
+      "slug": "samsung-galaxy-a54-5g-128gb-graphite-794fc6",
+      "description": "Samsung Galaxy A54 5G, 128GB, Graphite. Original device with full accessories and warranty.",
+      "price": 2450,
+      "compareAtPrice": 2900,
+      "images": [
+        "/images/products/samsung_a54_graphite_1781942916459.png",
+        "/images/products/electronics_1.png",
+        "/images/products/tech_variant_1.png"
+      ],
+      "variants": [
+        {
+          "id": "fe3ba96c-b482-409e-a2ca-45cf3c6eadd8",
+          "name": "Storage",
+          "value": "128GB",
+          "price": 0
+        },
+        {
+          "id": "1a327642-0000-4ca0-a2a1-53d1c23c6f8d",
+          "name": "Storage",
+          "value": "256GB",
+          "price": 0
+        },
+        {
+          "id": "d195e1ee-e7ba-4852-be24-cb054947dce2",
+          "name": "Colour",
+          "value": "Graphite",
+          "price": 0
+        },
+        {
+          "id": "ed93f587-a84d-4f71-838e-6bc0fa6d8105",
+          "name": "Colour",
+          "value": "Lime",
+          "price": 0
+        },
+        {
+          "id": "21577813-070f-443b-bcaa-daa5d0ea84db",
+          "name": "Colour",
+          "value": "Violet",
+          "price": 0
+        }
+      ],
+      "stock": 131,
+      "sku": "KTU-NEW-084",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 40,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "a9aad9ed-3d2f-4c3e-b0f9-be444eb21393",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "addb294a-dd01-4d53-b305-8c0ccd3a4528",
+      "title": "Samsung Galaxy A54 5G, 256GB, Violet",
+      "slug": "samsung-galaxy-a54-5g-256gb-violet-b21393",
+      "description": "Samsung Galaxy A54 5G, 256GB, Violet. Original device with full accessories and warranty.",
+      "price": 2750,
+      "compareAtPrice": 3200,
+      "images": [
+        "/images/products/samsung_a54_violet_1781942947587.png",
+        "/images/products/samsung_a54_lime_1781942937941.png",
+        "/images/products/tech_variant_2.png"
+      ],
+      "variants": [
+        {
+          "id": "1ddeb5d3-aa20-49e7-8b09-2df7f32a2bf5",
+          "name": "Colour",
+          "value": "Violet",
+          "price": 0
+        },
+        {
+          "id": "e91c4808-020c-4514-ad1f-02d96913cae1",
+          "name": "Colour",
+          "value": "Graphite",
+          "price": 0
+        }
+      ],
+      "stock": 148,
+      "sku": "KTU-NEW-085",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 53,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "a4655a56-a7ff-48cc-9313-c7578f89ac86",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "addb294a-dd01-4d53-b305-8c0ccd3a4528",
+      "title": "Tempered Glass Screen Protector, Pack of 3",
+      "slug": "tempered-glass-screen-protector-pack-of-3-89ac86",
+      "description": "Tempered Glass Screen Protector, Pack of 3. Original device with full accessories and warranty.",
+      "price": 40,
+      "compareAtPrice": 55,
+      "images": [
+        "/images/products/electronics_1.png",
+        "/images/products/electronics_2.png"
+      ],
+      "variants": [],
+      "stock": 35,
+      "sku": "KTU-NEW-086",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 11,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "db0bae8d-aa5a-4886-8e98-3530188c134a",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "addb294a-dd01-4d53-b305-8c0ccd3a4528",
+      "title": "Rugged Shockproof Phone Case, Drop Tested",
+      "slug": "rugged-shockproof-phone-case-drop-tested-8c134a",
+      "description": "Rugged Shockproof Phone Case, Drop Tested. Original device with full accessories and warranty.",
+      "price": 65,
+      "compareAtPrice": 90,
+      "images": [
+        "/images/products/tech_variant_3.png",
+        "/images/products/tech_variant_4.png"
+      ],
+      "variants": [
+        {
+          "id": "1a0f7c6a-c59c-4f98-9a57-01cb15999d48",
+          "name": "Colour",
+          "value": "Black",
+          "price": 0
+        },
+        {
+          "id": "5f04ad1b-ac10-40c8-8c56-232144fd7a14",
+          "name": "Colour",
+          "value": "Clear",
+          "price": 0
+        },
+        {
+          "id": "4ea8a17f-340e-421b-86b4-a2bca28a31d7",
+          "name": "Colour",
+          "value": "Navy",
+          "price": 0
+        }
+      ],
+      "stock": 52,
+      "sku": "KTU-NEW-087",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 24,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "9aad64c7-02e8-4a3d-a840-febdda62af48",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "addb294a-dd01-4d53-b305-8c0ccd3a4528",
+      "title": "USB-C to Lightning Fast Charging Cable, 2m",
+      "slug": "usb-c-to-lightning-fast-charging-cable-2m-62af48",
+      "description": "USB-C to Lightning Fast Charging Cable, 2m. Original device with full accessories and warranty.",
+      "price": 45,
+      "compareAtPrice": 62,
+      "images": [
+        "/images/products/tech_variant_5.png",
+        "/images/products/electronics_1.png"
+      ],
+      "variants": [
+        {
+          "id": "8f5d8444-ead2-4e8a-8bc7-914799e8806d",
+          "name": "Length",
+          "value": "1m",
+          "price": 0
+        },
+        {
+          "id": "12c95da1-9d88-40aa-aebd-24da9087272e",
+          "name": "Length",
+          "value": "2m",
+          "price": 0
+        }
+      ],
+      "stock": 69,
+      "sku": "KTU-NEW-088",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 37,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "f7159a01-4314-4ab8-9587-ac01f176679a",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "addb294a-dd01-4d53-b305-8c0ccd3a4528",
+      "title": "Wireless Magnetic Car Phone Mount",
+      "slug": "wireless-magnetic-car-phone-mount-76679a",
+      "description": "Wireless Magnetic Car Phone Mount. Original device with full accessories and warranty.",
+      "price": 75,
+      "compareAtPrice": 100,
+      "images": [
+        "/images/products/tech_variant_1.png",
+        "/images/products/tech_variant_3.png"
+      ],
+      "variants": [],
+      "stock": 86,
+      "sku": "KTU-NEW-089",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 50,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "9914dac4-388c-4db8-ac1a-c4e058bc4859",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "addb294a-dd01-4d53-b305-8c0ccd3a4528",
+      "title": "Phone Ring Holder and Stand, Aluminium",
+      "slug": "phone-ring-holder-and-stand-aluminium-bc4859",
+      "description": "Phone Ring Holder and Stand, Aluminium. Original device with full accessories and warranty.",
+      "price": 30,
+      "compareAtPrice": 42,
+      "images": [
+        "/images/products/tech_variant_4.png",
+        "/images/products/tech_variant_2.png"
+      ],
+      "variants": [
+        {
+          "id": "41d5ac6c-e685-43f0-a351-b82b4fd8993a",
+          "name": "Colour",
+          "value": "Black",
+          "price": 0
+        },
+        {
+          "id": "8b07dbff-b947-4fc7-a94b-e0550b238fd2",
+          "name": "Colour",
+          "value": "Silver",
+          "price": 0
+        },
+        {
+          "id": "f8ed2db9-cb44-4d52-919f-5908c2609464",
+          "name": "Colour",
+          "value": "Rose Gold",
+          "price": 0
+        }
+      ],
+      "stock": 103,
+      "sku": "KTU-NEW-090",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 8,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "4c063a5d-c165-42cd-a15b-a21c46b60181",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "addb294a-dd01-4d53-b305-8c0ccd3a4528",
+      "title": "Bluetooth 5.3 In-Ear Headphones with Microphone",
+      "slug": "bluetooth-53-in-ear-headphones-with-microphone-b60181",
+      "description": "Bluetooth 5.3 In-Ear Headphones with Microphone. Original device with full accessories and warranty.",
+      "price": 110,
+      "compareAtPrice": 150,
+      "images": [
+        "/images/products/electronics_2.png",
+        "/images/products/electronics_1.png"
+      ],
+      "variants": [],
+      "stock": 120,
+      "sku": "KTU-NEW-091",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 21,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "769c1b99-010b-4994-b930-776bb9d6c137",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "addb294a-dd01-4d53-b305-8c0ccd3a4528",
+      "title": "65W Multi-Port USB-C Wall Charger, 3 Ports",
+      "slug": "65w-multi-port-usb-c-wall-charger-3-ports-d6c137",
+      "description": "65W Multi-Port USB-C Wall Charger, 3 Ports. Original device with full accessories and warranty.",
+      "price": 130,
+      "compareAtPrice": 175,
+      "images": [
+        "/images/products/electronics_1.png",
+        "/images/products/tech_variant_5.png"
+      ],
+      "variants": [],
+      "stock": 137,
+      "sku": "KTU-NEW-092",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 34,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "d1eebaff-40cf-4cf0-8c55-4b77402d638e",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "9f49980a-3a65-41d7-98b3-2ef8dcad3766",
+      "title": "Portable Folding Wooden Lap Desk with Tablet Holder",
+      "slug": "portable-folding-wooden-lap-desk-with-tablet-holder-2d638e",
+      "description": "Portable Folding Wooden Lap Desk with Tablet Holder. Practical dorm and home furniture that saves space.",
+      "price": 120,
+      "compareAtPrice": 160,
+      "images": [
+        "/images/products/home_1.png",
+        "/images/products/home_2.png"
+      ],
+      "variants": [
+        {
+          "id": "9132bb3f-144b-46a6-a56b-1a30a53a0697",
+          "name": "Finish",
+          "value": "Natural Bamboo",
+          "price": 0
+        },
+        {
+          "id": "50d22e88-ac64-40ab-81dc-79427489e8d3",
+          "name": "Finish",
+          "value": "Dark Walnut",
+          "price": 0
+        }
+      ],
+      "stock": 24,
+      "sku": "KTU-NEW-093",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 47,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "59efda80-ffb9-4668-8e6d-d2a51072190b",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "9f49980a-3a65-41d7-98b3-2ef8dcad3766",
+      "title": "Bamboo 4-Tier Shoe Rack, Space Saving",
+      "slug": "bamboo-4-tier-shoe-rack-space-saving-72190b",
+      "description": "Bamboo 4-Tier Shoe Rack, Space Saving. Practical dorm and home furniture that saves space.",
+      "price": 150,
+      "compareAtPrice": 200,
+      "images": [
+        "/images/products/bamboo_rack_1781942977509.png",
+        "/images/products/home_1.png"
+      ],
+      "variants": [],
+      "stock": 41,
+      "sku": "KTU-NEW-094",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 60,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "e6b64e46-389c-4f43-85ae-8b8d78820635",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "9f49980a-3a65-41d7-98b3-2ef8dcad3766",
+      "title": "Mini Fridge 45L, Energy Efficient, Dorm Size",
+      "slug": "mini-fridge-45l-energy-efficient-dorm-size-820635",
+      "description": "Mini Fridge 45L, Energy Efficient, Dorm Size. Practical dorm and home furniture that saves space.",
+      "price": 950,
+      "compareAtPrice": 1200,
+      "images": [
+        "/images/products/home_1.png",
+        "/images/products/home_2.png"
+      ],
+      "variants": [
+        {
+          "id": "594b0c3f-3b9d-47ab-9e44-6f695a5fdd92",
+          "name": "Capacity",
+          "value": "45L",
+          "price": 0
+        },
+        {
+          "id": "bfac76a8-5f1c-4a3e-a2d2-2b5240f502f9",
+          "name": "Capacity",
+          "value": "60L",
+          "price": 0
+        }
+      ],
+      "stock": 58,
+      "sku": "KTU-NEW-095",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 18,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "8ab7cac9-1fc6-45e7-a1ea-6670b324f038",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "9f49980a-3a65-41d7-98b3-2ef8dcad3766",
+      "title": "Single Bed Foam Mattress, Medium Firm, 4 Inch",
+      "slug": "single-bed-foam-mattress-medium-firm-4-inch-24f038",
+      "description": "Single Bed Foam Mattress, Medium Firm, 4 Inch. Practical dorm and home furniture that saves space.",
+      "price": 480,
+      "compareAtPrice": 620,
+      "images": [
+        "/images/products/home_2.png",
+        "/images/products/home_1.png"
+      ],
+      "variants": [
+        {
+          "id": "faaa16c0-f6ec-48b7-80d3-a0fda6b21f1b",
+          "name": "Size",
+          "value": "Single",
+          "price": 0
+        },
+        {
+          "id": "2a2eae91-b74d-4b9b-bcef-aa094883c171",
+          "name": "Size",
+          "value": "Double",
+          "price": 0
+        }
+      ],
+      "stock": 75,
+      "sku": "KTU-NEW-096",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 31,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "41ce97ea-78b8-4751-91cb-e3ea05fba0c1",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "9f49980a-3a65-41d7-98b3-2ef8dcad3766",
+      "title": "3-Speed Pedestal Standing Fan, 16 Inch",
+      "slug": "3-speed-pedestal-standing-fan-16-inch-fba0c1",
+      "description": "3-Speed Pedestal Standing Fan, 16 Inch. Practical dorm and home furniture that saves space.",
+      "price": 320,
+      "compareAtPrice": 420,
+      "images": [
+        "/images/products/home_1.png",
+        "/images/products/home_2.png"
+      ],
+      "variants": [],
+      "stock": 92,
+      "sku": "KTU-NEW-097",
+      "featured": true,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 44,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "9865c8fb-7107-4ec8-a91f-a012e3ba8090",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "9f49980a-3a65-41d7-98b3-2ef8dcad3766",
+      "title": "Collapsible Wardrobe with Shelves, Fabric",
+      "slug": "collapsible-wardrobe-with-shelves-fabric-ba8090",
+      "description": "Collapsible Wardrobe with Shelves, Fabric. Practical dorm and home furniture that saves space.",
+      "price": 260,
+      "compareAtPrice": 340,
+      "images": [
+        "/images/products/bamboo_rack_1781942977509.png",
+        "/images/products/home_2.png"
+      ],
+      "variants": [],
+      "stock": 109,
+      "sku": "KTU-NEW-098",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 57,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "719a459b-6755-4611-b4e3-6f8da8d293fc",
+      "vendorId": "d463949f-a2ff-47fb-9321-7f342c9d9aa3",
+      "categoryId": "9f49980a-3a65-41d7-98b3-2ef8dcad3766",
+      "title": "Bedside Nightstand with Drawer, Compact",
+      "slug": "bedside-nightstand-with-drawer-compact-d293fc",
+      "description": "Bedside Nightstand with Drawer, Compact. Practical dorm and home furniture that saves space.",
+      "price": 210,
+      "compareAtPrice": 280,
+      "images": [
+        "/images/products/center_table_1781943713080.png",
+        "/images/products/chair_grey.png"
+      ],
+      "variants": [],
+      "stock": 126,
+      "sku": "KTU-NEW-099",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 15,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
+    },
+    {
+      "id": "ed90b88b-4d90-4c4c-9202-e43a77a5602f",
+      "vendorId": "v-store-luxury-001",
+      "categoryId": "9f49980a-3a65-41d7-98b3-2ef8dcad3766",
+      "title": "Under-Bed Storage Box Set, 2 Pieces, Wheeled",
+      "slug": "under-bed-storage-box-set-2-pieces-wheeled-a5602f",
+      "description": "Under-Bed Storage Box Set, 2 Pieces, Wheeled. Practical dorm and home furniture that saves space.",
+      "price": 150,
+      "compareAtPrice": 200,
+      "images": [
+        "/images/products/bamboo_rack_1781942977509.png",
+        "/images/products/clay_vase_1781943685864.png"
+      ],
+      "variants": [],
+      "stock": 143,
+      "sku": "KTU-NEW-100",
+      "featured": false,
+      "active": true,
+      "averageRating": 4.3,
+      "reviewCount": 28,
+      "createdAt": "2026-12-15T18:41:27.308Z",
+      "updatedAt": "2026-12-15T18:41:27.308Z"
     }
   ],
   "Review": [],
