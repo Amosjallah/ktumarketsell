@@ -7,6 +7,7 @@ import { useAuth } from "@/context/auth-context";
 import { apiFetch } from "@/lib/api";
 import { SITE_NAME_SHORT } from "@/lib/site";
 import { STOCK_IMAGES } from "@/lib/stock-images";
+import { formatPrice } from "@/lib/currency";
 
 type OrderRow = {
   _id: string;
@@ -52,10 +53,44 @@ export default function OrdersPage() {
         <span className="mx-1.5">/</span>
         <span className="text-zinc-700 dark:text-zinc-300">Orders</span>
       </nav>
-      <h1 className="font-serif mt-4 text-3xl font-semibold text-zinc-900 dark:text-white">Your orders</h1>
-      <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-        Purchases on {SITE_NAME_SHORT} — tap an order for line items and vendor split.
-      </p>
+      <div className="flex flex-wrap items-center justify-between gap-4 mt-4 print:hidden">
+        <div>
+          <h1 className="font-serif text-3xl font-semibold text-zinc-900 dark:text-white">Your orders</h1>
+          <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
+            Purchases on {SITE_NAME_SHORT} — tap an order for line items and vendor split.
+          </p>
+        </div>
+        {orders.length > 0 && (
+          <div className="flex gap-2">
+            <button
+              onClick={() => {
+                const rows = orders.map(o => ({
+                  OrderNumber: o.orderNumber,
+                  Date: new Date(o.createdAt).toLocaleString(),
+                  Status: o.status,
+                  Total: o.total
+                }));
+                import("@/lib/exportCsv").then(m => m.exportToCsv("customer_purchase_history", rows));
+              }}
+              className="rounded-xl border border-zinc-300 bg-white px-3 py-2 text-xs font-semibold text-zinc-700 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-200"
+            >
+              Export CSV
+            </button>
+            <button
+              onClick={() => window.print()}
+              className="rounded-xl bg-amber-600 px-3 py-2 text-xs font-semibold text-white shadow-sm hover:bg-amber-500"
+            >
+              Print Statement
+            </button>
+          </div>
+        )}
+      </div>
+
+      {/* Printable Header for Customer */}
+      <div className="hidden print:block mb-8 border-b pb-4 mt-4">
+        <h1 className="text-xl font-bold uppercase">KTU E-MARKET - Customer Purchase Statement</h1>
+        <p className="text-xs text-zinc-500">Account: {user.email} • Statement Date: {new Date().toLocaleDateString()}</p>
+      </div>
 
       {loading ? (
         <p className="mt-8 text-sm text-zinc-500">Loading…</p>
@@ -84,7 +119,7 @@ export default function OrdersPage() {
                 <span className="rounded-full bg-zinc-100 px-2.5 py-0.5 text-xs font-medium capitalize text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
                   {o.status.replace(/_/g, " ")}
                 </span>
-                <span className="font-semibold text-zinc-900 dark:text-white">${Number(o.total).toFixed(2)}</span>
+                <span className="font-semibold text-zinc-900 dark:text-white">{formatPrice(Number(o.total))}</span>
               </Link>
             </li>
           ))}

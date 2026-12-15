@@ -91,7 +91,7 @@ The Express API in **`backend/`** must run on another host (Railway, Render, Fly
 
 - **Stripe:** Set `STRIPE_SECRET_KEY` in `backend/.env`. Success page calls `/api/checkout/verify-session` to finalize stock and notifications.
 - **Demo mode:** If the Stripe key is missing or still the placeholder, checkout completes without redirecting to Stripe.
-- **Paystack:** Not implemented here; you can mirror the Stripe verify/finalize pattern.
+- **Paystack:** Set `PAYSTACK_SECRET_KEY` and `PAYSTACK_CURRENCY` in `backend/.env`. Success page calls `/api/checkout/verify-paystack` to finalize order, and webhooks are handled at `/api/checkout/webhook-paystack` with HMAC signature validation.
 
 ## Roles & routes
 

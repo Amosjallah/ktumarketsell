@@ -1,28 +1,131 @@
 import Image from "next/image";
 import Link from "next/link";
-import { SITE_NAME, SITE_NAME_SHORT } from "@/lib/site";
-import { HomeHeroSlider } from "@/components/home-hero-slider";
+import { SITE_NAME_SHORT } from "@/lib/site";
+export { HomeHero } from "./home-hero";
 
-/** Fallback imagery for category cards when the API has no image (verified Unsplash IDs). */
-export const HOME_CATEGORY_IMAGES = [
-  "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80",
-  "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80",
-  "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80",
-  "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-  "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80",
-  "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80",
-] as const;
+export const HOME_CATEGORY_IMAGES: Record<string, string> = {
+  "beauty": "/images/categories/beauty.png",
+  "beauty-personal-care": "/images/categories/beauty.png",
+  "beauty-health-hair": "/images/categories/beauty.png",
+  "electronics": "/images/categories/electronics.png",
+  "consumer-electronics": "/images/categories/electronics.png",
+  "fashion": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80",
+  "womens-clothing": "/images/categories/womens.png",
+  "womens-fashion": "/images/categories/womens.png",
+  "mens-clothing": "/images/categories/mens.png",
+  "mens-fashion": "/images/categories/mens.png",
+  "home": "/images/categories/home.png",
+  "home-living": "/images/categories/home.png",
+  "home-pet-appliances": "/images/categories/home.png",
+  "textbooks-study-materials": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80",
+  "food-snacks": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+  "campus-services": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80",
+  "sports-fitness": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80",
+  "sports": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80",
+  "stationery": "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80",
+  "stationery-supplies": "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80",
+  "supermarket": "/images/categories/supermarket.png",
+  "phones-telecommunications": "/images/categories/phones.png",
+  "phones-accessories": "/images/categories/phones.png",
+  "phones": "/images/categories/phones.png",
+  "furniture-dorm-essentials": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80",
+  "computer-office-security": "/images/categories/computers.png",
+  "computers": "/images/categories/computers.png",
+  "jewelry-watches": "/images/categories/jewelry.png",
+  "jewelry": "/images/categories/jewelry.png",
+  "bags-shoes": "/images/categories/bags.png",
+  "bags": "/images/categories/bags.png",
+  default: "/images/categories/home.png",
+};
+
+export function getCategoryImage(cat?: { slug?: string; name?: string; image?: string } | string | null): string {
+  if (!cat) return HOME_CATEGORY_IMAGES.default;
+  
+  if (typeof cat === "string") {
+    const slug = cat.toLowerCase().trim();
+    if (HOME_CATEGORY_IMAGES[slug]) return HOME_CATEGORY_IMAGES[slug];
+    return resolveKeywordImage(slug, "");
+  }
+
+  if (cat.image && typeof cat.image === "string" && cat.image.trim().length > 0) {
+    return cat.image.trim();
+  }
+
+  const slug = (cat.slug || "").toLowerCase().trim();
+  const name = (cat.name || "").toLowerCase().trim();
+
+  if (slug && HOME_CATEGORY_IMAGES[slug]) {
+    return HOME_CATEGORY_IMAGES[slug];
+  }
+
+  return resolveKeywordImage(slug, name);
+}
+
+function resolveKeywordImage(slug: string, name: string): string {
+  const combined = `${slug} ${name}`.toLowerCase();
+
+  if (combined.includes("book") || combined.includes("textbook") || combined.includes("study")) {
+    return "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80";
+  }
+  if (combined.includes("food") || combined.includes("snack") || combined.includes("meal") || combined.includes("drink") || combined.includes("grocery")) {
+    return "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80";
+  }
+  if (combined.includes("service") || combined.includes("laundry") || combined.includes("print") || combined.includes("tutor")) {
+    return "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80";
+  }
+  if (combined.includes("sport") || combined.includes("fitness") || combined.includes("gym") || combined.includes("workout")) {
+    return "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80";
+  }
+  if (combined.includes("beauty") || combined.includes("skincare") || combined.includes("hair") || combined.includes("care")) {
+    return "/images/categories/beauty.png";
+  }
+  if (combined.includes("stationery") || combined.includes("pen") || combined.includes("paper") || combined.includes("note")) {
+    return "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80";
+  }
+  if (combined.includes("phone") || combined.includes("mobile") || combined.includes("cell") || combined.includes("telecom")) {
+    return "/images/categories/phones.png";
+  }
+  if (combined.includes("computer") || combined.includes("laptop") || combined.includes("office")) {
+    return "/images/categories/computers.png";
+  }
+  if (combined.includes("electronic") || combined.includes("gadget") || combined.includes("tech")) {
+    return "/images/categories/electronics.png";
+  }
+  if (combined.includes("women") || combined.includes("female") || combined.includes("lady")) {
+    return "/images/categories/womens.png";
+  }
+  if (combined.includes("men") || combined.includes("male") || combined.includes("guy")) {
+    return "/images/categories/mens.png";
+  }
+  if (combined.includes("bag") || combined.includes("shoe") || combined.includes("footwear")) {
+    return "/images/categories/bags.png";
+  }
+  if (combined.includes("jewelry") || combined.includes("watch") || combined.includes("accessory")) {
+    return "/images/categories/jewelry.png";
+  }
+  if (combined.includes("fashion") || combined.includes("apparel") || combined.includes("cloth")) {
+    return "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80";
+  }
+  if (combined.includes("supermarket") || combined.includes("pantry")) {
+    return "/images/categories/supermarket.png";
+  }
+  if (combined.includes("dorm") || combined.includes("furniture") || combined.includes("living") || combined.includes("home")) {
+    return "/images/categories/home.png";
+  }
+
+  return HOME_CATEGORY_IMAGES.default;
+}
 
 const img = {
   browse: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=85",
   vendor: "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=900&q=85",
-  delivery: "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=85",
+  delivery: "/images/home/delivery.jpg",
   lifestyle: "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85",
   craft: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85",
   tech: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=85",
-  avatar1: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
-  avatar2: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
-  avatar3: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80",
+  avatar1: "/images/avatars/avatar1.jpg",
+  avatar2: "/images/avatars/avatar2.jpg",
+  avatar3: "/images/avatars/avatar3.jpg",
 };
 
 function IconShield({ className }: { className?: string }) {
@@ -86,69 +189,7 @@ function IconHeart({ className }: { className?: string }) {
   );
 }
 
-export function HomeHero() {
-  return (
-    <section className="relative overflow-hidden border-b border-zinc-200 bg-gradient-to-b from-white to-zinc-50 dark:border-zinc-800 dark:from-zinc-950 dark:to-zinc-900">
-      <div className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-amber-400/10 blur-3xl dark:bg-amber-500/10" />
-      <div className="pointer-events-none absolute -bottom-32 -left-24 h-80 w-80 rounded-full bg-zinc-400/10 blur-3xl dark:bg-zinc-600/10" />
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 sm:py-24 lg:grid-cols-2 lg:gap-16">
-        <div className="max-w-xl animate-fade-in">
-            <p className="text-sm font-medium uppercase tracking-widest text-amber-700 dark:text-amber-400">
-              {SITE_NAME}
-            </p>
-          <h1 className="font-serif mt-4 text-4xl font-semibold tracking-tight text-zinc-900 sm:text-5xl dark:text-white">
-            Discover products from vendors you will love.
-          </h1>
-          <p className="mt-4 text-lg text-zinc-600 dark:text-zinc-400">
-            Premium multi-vendor shopping with secure checkout, honest reviews, wishlists, in-app messaging, and stores you can
-            trust—all in one place.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Link
-              href="/marketplace"
-              className="rounded-lg bg-zinc-900 px-6 py-3 text-sm font-semibold text-amber-100 shadow-lg transition hover:bg-zinc-800 dark:bg-amber-600 dark:text-neutral-950 dark:hover:bg-amber-500"
-            >
-              Shop the marketplace
-            </Link>
-            <Link
-              href="/?auth=register"
-              className="rounded-lg border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold text-zinc-900 transition hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white dark:hover:bg-zinc-800"
-            >
-              Start selling
-            </Link>
-            <Link
-              href="/shops"
-              className="rounded-lg border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold text-zinc-900 transition hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white dark:hover:bg-zinc-800"
-            >
-              All shops
-            </Link>
-            <Link
-              href="/contact"
-              className="rounded-lg px-6 py-3 text-sm font-semibold text-zinc-600 underline-offset-4 hover:text-zinc-900 hover:underline dark:text-zinc-400 dark:hover:text-white"
-            >
-              Talk to us
-            </Link>
-          </div>
-          <dl className="mt-10 grid grid-cols-3 gap-6 border-t border-zinc-200 pt-8 dark:border-zinc-800">
-            <div>
-              <dt className="text-xs font-medium uppercase tracking-wide text-zinc-500">Vendors</dt>
-              <dd className="font-serif mt-1 text-2xl font-semibold text-zinc-900 dark:text-white">200+</dd>
-            </div>
-            <div>
-              <dt className="text-xs font-medium uppercase tracking-wide text-zinc-500">Listings</dt>
-              <dd className="font-serif mt-1 text-2xl font-semibold text-zinc-900 dark:text-white">5k+</dd>
-            </div>
-            <div>
-              <dt className="text-xs font-medium uppercase tracking-wide text-zinc-500">Categories</dt>
-              <dd className="font-serif mt-1 text-2xl font-semibold text-zinc-900 dark:text-white">40+</dd>
-            </div>
-          </dl>
-        </div>
-        <HomeHeroSlider />
-      </div>
-    </section>
-  );
-}
+
 
 export function HomeStatsBanner() {
   const items = [
@@ -162,8 +203,8 @@ export function HomeStatsBanner() {
       <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:grid-cols-2 lg:grid-cols-4">
         {items.map((item) => (
           <div key={item.label} className="text-center lg:text-left">
-            <p className="text-sm font-semibold text-amber-200/90">{item.label}</p>
-            <p className="mt-1 text-xs text-zinc-400">{item.sub}</p>
+            <p className="text-sm font-semibold text-white">{item.label}</p>
+            <p className="mt-1 text-xs text-white opacity-90">{item.sub}</p>
           </div>
         ))}
       </div>
@@ -215,25 +256,25 @@ export function HomeFeatures() {
     },
   ];
   return (
-    <section id="features" className="scroll-mt-28 mx-auto max-w-7xl px-4 py-16 sm:py-20">
+    <section id="features" className="scroll-mt-28 mx-auto max-w-7xl px-4 py-8 sm:py-10">
       <div className="max-w-2xl">
-        <p className="text-sm font-semibold uppercase tracking-widest text-amber-700 dark:text-amber-400">Platform</p>
-        <h2 className="font-serif mt-2 text-3xl font-semibold text-zinc-900 sm:text-4xl dark:text-white">
+        <p className="text-xs font-semibold uppercase tracking-widest text-amber-700 dark:text-amber-400">Platform</p>
+        <h2 className="font-serif mt-1 text-2xl font-semibold text-zinc-900 sm:text-3xl dark:text-white">
           Everything you expect from a modern marketplace
         </h2>
-        <p className="mt-3 text-zinc-600 dark:text-zinc-400">
+        <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
           Built for shoppers who want choice and for sellers who want reach—without sacrificing clarity or security.
         </p>
       </div>
-      <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {features.map((f) => (
           <div
             key={f.title}
-            className="group rounded-2xl border border-zinc-200 bg-white p-6 transition hover:border-amber-500/40 hover:shadow-lg dark:border-zinc-800 dark:bg-zinc-900/50 dark:hover:border-amber-500/30"
+            className="group rounded-2xl border border-zinc-200 bg-white p-5 transition hover:border-amber-500/40 hover:shadow-lg dark:border-zinc-800 dark:bg-zinc-900/50 dark:hover:border-amber-500/30"
           >
-            <f.icon className="h-9 w-9 text-amber-700 transition group-hover:scale-105 dark:text-amber-400" />
-            <h3 className="mt-4 font-semibold text-zinc-900 dark:text-white">{f.title}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">{f.body}</p>
+            <f.icon className="h-8 w-8 text-amber-700 transition group-hover:scale-105 dark:text-amber-400" />
+            <h3 className="mt-3 font-semibold text-sm text-zinc-900 dark:text-white">{f.title}</h3>
+            <p className="mt-1.5 text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">{f.body}</p>
           </div>
         ))}
       </div>
@@ -266,27 +307,27 @@ export function HomeHowItWorks() {
     },
   ];
   return (
-    <section id="how-it-works" className="scroll-mt-28 border-y border-zinc-200 bg-zinc-50 py-16 dark:border-zinc-800 dark:bg-zinc-900/40 sm:py-20">
+    <section id="how-it-works" className="scroll-mt-28 border-y border-zinc-200 bg-zinc-50 py-8 dark:border-zinc-800 dark:bg-zinc-900/40 sm:py-10">
       <div className="mx-auto max-w-7xl px-4">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-widest text-amber-700 dark:text-amber-400">How it works</p>
-            <h2 className="font-serif mt-2 text-3xl font-semibold text-zinc-900 dark:text-white">From discovery to doorstep</h2>
+            <p className="text-xs font-semibold uppercase tracking-widest text-amber-700 dark:text-amber-400">How it works</p>
+            <h2 className="font-serif mt-1 text-2xl font-semibold text-zinc-900 dark:text-white sm:text-3xl">From discovery to doorstep</h2>
           </div>
-          <Link href="/marketplace" className="text-sm font-semibold text-amber-800 hover:underline dark:text-amber-400">
+          <Link href="/marketplace" className="text-xs font-semibold text-amber-800 hover:underline dark:text-amber-400">
             Browse all products →
           </Link>
         </div>
-        <div className="mt-12 grid gap-10 lg:grid-cols-3">
+        <div className="mt-6 grid gap-5 lg:grid-cols-3">
           {steps.map((s) => (
             <article key={s.n} className="overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-sm dark:border-zinc-800 dark:bg-zinc-950">
-              <div className="relative aspect-[16/10]">
+              <div className="relative aspect-[16/9]">
                 <Image src={s.image} alt={s.alt} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 33vw" />
               </div>
-              <div className="p-6">
-                <span className="text-xs font-bold text-amber-700 dark:text-amber-400">{s.n}</span>
-                <h3 className="font-serif mt-2 text-xl font-semibold text-zinc-900 dark:text-white">{s.title}</h3>
-                <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">{s.text}</p>
+              <div className="p-5">
+                <span className="text-[11px] font-bold text-amber-700 dark:text-amber-400">{s.n}</span>
+                <h3 className="font-serif mt-1 text-lg font-semibold text-zinc-900 dark:text-white">{s.title}</h3>
+                <p className="mt-1 text-xs text-zinc-600 dark:text-zinc-400">{s.text}</p>
               </div>
             </article>
           ))}
@@ -321,41 +362,41 @@ export function HomeEditorial() {
     },
   ];
   return (
-    <section className="mx-auto max-w-7xl px-4 py-16 sm:py-20">
-      <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+    <section className="mx-auto max-w-7xl px-4 py-8 sm:py-10">
+      <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-widest text-amber-700 dark:text-amber-400">Collections</p>
-          <h2 className="font-serif mt-2 text-3xl font-semibold text-zinc-900 dark:text-white">Shop the look</h2>
-          <p className="mt-2 max-w-xl text-zinc-600 dark:text-zinc-400">
+          <p className="text-xs font-semibold uppercase tracking-widest text-amber-700 dark:text-amber-400">Collections</p>
+          <h2 className="font-serif mt-1 text-2xl font-semibold text-zinc-900 sm:text-3xl dark:text-white">Shop the look</h2>
+          <p className="mt-1 max-w-xl text-xs text-zinc-600 dark:text-zinc-400">
             Editorial-style highlights—tap through to the marketplace to see live inventory from our vendors.
           </p>
         </div>
       </div>
-      <div className="mt-10 grid gap-4 lg:grid-cols-3">
+      <div className="mt-6 grid gap-4 lg:grid-cols-3">
         <Link
           href={tiles[0].href}
-          className="group relative min-h-[280px] overflow-hidden rounded-2xl border border-zinc-200 lg:col-span-2 lg:min-h-[320px] dark:border-zinc-800"
+          className="group relative min-h-[220px] overflow-hidden rounded-2xl border border-zinc-200 lg:col-span-2 lg:min-h-[260px] dark:border-zinc-800"
         >
           <Image src={tiles[0].image} alt={tiles[0].alt} fill className="object-cover transition duration-500 group-hover:scale-105" sizes="(max-width: 1024px) 100vw, 66vw" />
           <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/80 via-zinc-950/20 to-transparent" />
-          <div className="absolute bottom-0 p-6 sm:p-8">
-            <h3 className="font-serif text-2xl font-semibold text-white">{tiles[0].title}</h3>
-            <p className="mt-1 text-sm text-zinc-200">{tiles[0].sub}</p>
-            <span className="mt-3 inline-block text-sm font-semibold text-amber-300 group-hover:underline">Shop category</span>
+          <div className="absolute bottom-0 p-5 sm:p-6">
+            <h3 className="font-serif text-xl font-semibold text-white">{tiles[0].title}</h3>
+            <p className="mt-0.5 text-xs text-zinc-200">{tiles[0].sub}</p>
+            <span className="mt-2 inline-block text-xs font-semibold text-amber-300 group-hover:underline">Shop category</span>
           </div>
         </Link>
-        <div className="grid gap-4">
+        <div className="grid gap-3">
           {tiles.slice(1).map((t) => (
             <Link
               key={t.title}
               href={t.href}
-              className="group relative min-h-[200px] overflow-hidden rounded-2xl border border-zinc-200 dark:border-zinc-800"
+              className="group relative min-h-[160px] overflow-hidden rounded-2xl border border-zinc-200 dark:border-zinc-800"
             >
               <Image src={t.image} alt={t.alt} fill className="object-cover transition duration-500 group-hover:scale-105" sizes="(max-width: 1024px) 100vw, 33vw" />
               <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/75 to-transparent" />
-              <div className="absolute bottom-0 p-5">
-                <h3 className="font-serif text-lg font-semibold text-white">{t.title}</h3>
-                <p className="text-xs text-zinc-200">{t.sub}</p>
+              <div className="absolute bottom-0 p-4">
+                <h3 className="font-serif text-base font-semibold text-white">{t.title}</h3>
+                <p className="text-[11px] text-zinc-200">{t.sub}</p>
               </div>
             </Link>
           ))}
@@ -368,43 +409,50 @@ export function HomeEditorial() {
 export function HomeTestimonials() {
   const quotes = [
     {
-      quote: "Finally a marketplace where I can open a store without losing my brand. The vendor dashboard is straightforward.",
-      name: "Amelia Chen",
+      quote: "This marketplace has been a game changer for my boutique in Accra. I get to keep my unique brand identity, and the vendor dashboard makes inventory management a breeze. Absolutely top-tier.",
+      name: "Ama Mensah",
       role: "Boutique owner",
       avatar: img.avatar1,
     },
     {
-      quote: "Checkout felt familiar and I liked seeing each vendor’s sub-order status. Messaging saved a sizing question.",
-      name: "Marcus Webb",
+      quote: "The unified checkout is incredibly smooth, and being able to track sub-orders from different vendors directly is so convenient. I used the messaging feature to ask about sneaker sizes and got an instant reply!",
+      name: "Kwame Osei",
       role: "Regular shopper",
       avatar: img.avatar2,
     },
     {
-      quote: "We use the admin tools for approvals and analytics. Onboarding vendors from the community was painless.",
-      name: "Sofia Reyes",
+      quote: "As an operator, the analytics and approval tools are robust and intuitive. We've successfully onboarded dozens of local artisans and vendors seamlessly. The platform practically runs itself.",
+      name: "Abena Appiah",
       role: "Marketplace operator",
       avatar: img.avatar3,
     },
   ];
   return (
-    <section id="testimonials" className="scroll-mt-28 border-t border-zinc-200 bg-gradient-to-b from-zinc-50 to-white py-16 dark:border-zinc-800 dark:from-zinc-900/30 dark:to-zinc-950 sm:py-20">
+    <section id="testimonials" className="scroll-mt-28 border-t border-zinc-200 bg-gradient-to-b from-zinc-50 to-white py-8 dark:border-zinc-800 dark:from-zinc-900/30 dark:to-zinc-950 sm:py-10">
       <div className="mx-auto max-w-7xl px-4">
-        <p className="text-center text-sm font-semibold uppercase tracking-widest text-amber-700 dark:text-amber-400">Voices</p>
-        <h2 className="font-serif mt-2 text-center text-3xl font-semibold text-zinc-900 dark:text-white">Loved by shoppers & sellers</h2>
-        <div className="mt-12 grid gap-8 lg:grid-cols-3">
+        <p className="text-center text-xs font-semibold uppercase tracking-widest text-amber-700 dark:text-amber-400">Voices</p>
+        <h2 className="font-serif mt-1 text-center text-2xl font-semibold text-zinc-900 sm:text-3xl dark:text-white">Loved by shoppers & sellers</h2>
+        <div className="mt-6 grid gap-5 lg:grid-cols-3">
           {quotes.map((q) => (
             <blockquote
               key={q.name}
-              className="flex flex-col rounded-2xl border border-zinc-200 bg-white p-8 shadow-sm dark:border-zinc-800 dark:bg-zinc-900/60"
+              className="flex flex-col rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm transition hover:shadow-md dark:border-zinc-800 dark:bg-zinc-900/60"
             >
-              <p className="flex-1 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">&ldquo;{q.quote}&rdquo;</p>
-              <footer className="mt-6 flex items-center gap-3 border-t border-zinc-100 pt-6 dark:border-zinc-800">
-                <div className="relative h-12 w-12 overflow-hidden rounded-full ring-2 ring-amber-500/30">
-                  <Image src={q.avatar} alt={q.name} fill className="object-cover" sizes="48px" />
+              <div className="mb-3 flex gap-1">
+                {[1, 2, 3, 4, 5].map((star) => (
+                  <svg key={star} className="h-3.5 w-3.5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                  </svg>
+                ))}
+              </div>
+              <p className="flex-1 text-xs leading-relaxed text-zinc-700 dark:text-zinc-300">&ldquo;{q.quote}&rdquo;</p>
+              <footer className="mt-4 flex items-center gap-3 border-t border-zinc-100 pt-4 dark:border-zinc-800">
+                <div className="relative h-10 w-10 overflow-hidden rounded-full ring-2 ring-amber-500/30">
+                  <Image src={q.avatar} alt={q.name} fill className="object-cover" sizes="40px" />
                 </div>
                 <div>
-                  <cite className="not-italic text-sm font-semibold text-zinc-900 dark:text-white">{q.name}</cite>
-                  <p className="text-xs text-zinc-500">{q.role}</p>
+                  <cite className="not-italic text-xs font-semibold text-zinc-900 dark:text-white">{q.name}</cite>
+                  <p className="text-[11px] text-zinc-500">{q.role}</p>
                 </div>
               </footer>
             </blockquote>
@@ -417,21 +465,21 @@ export function HomeTestimonials() {
 
 export function HomeVendorCta() {
   return (
-    <section className="mx-auto max-w-7xl px-4 py-16 sm:py-20">
+    <section className="mx-auto max-w-7xl px-4 py-8 sm:py-10">
       <div className="overflow-hidden rounded-3xl border border-zinc-200 bg-zinc-900 dark:border-zinc-800">
         <div className="grid lg:grid-cols-2">
-          <div className="relative min-h-[280px] lg:min-h-[360px]">
+          <div className="relative min-h-[220px] lg:min-h-[280px]">
             <Image src={img.vendor} alt="Merchant reviewing sales on a tablet" fill className="object-cover opacity-90 lg:rounded-l-3xl" sizes="(max-width: 1024px) 100vw, 50vw" />
             <div className="absolute inset-0 bg-gradient-to-r from-zinc-950/80 to-zinc-950/20 lg:bg-gradient-to-t lg:from-zinc-950/90 lg:to-transparent" />
           </div>
-          <div className="flex flex-col justify-center px-8 py-12 lg:px-12">
-            <p className="text-sm font-semibold uppercase tracking-widest text-amber-400">For vendors</p>
-            <h2 className="font-serif mt-3 text-3xl font-semibold text-white sm:text-4xl">Grow your audience on {SITE_NAME_SHORT}</h2>
-            <p className="mt-4 text-sm leading-relaxed text-zinc-300">
+          <div className="flex flex-col justify-center px-6 py-8 lg:px-10">
+            <p className="text-xs font-semibold uppercase tracking-widest text-amber-400">For vendors</p>
+            <h2 className="font-serif mt-2 text-2xl font-semibold text-white sm:text-3xl">Grow your audience on {SITE_NAME_SHORT}</h2>
+            <p className="mt-2 text-xs leading-relaxed text-zinc-300">
               List products with rich images, manage inventory, fulfill sub-orders, and chat with customers from one vendor
               dashboard—plus analytics when you are ready to scale.
             </p>
-            <ul className="mt-6 space-y-2 text-sm text-zinc-300">
+            <ul className="mt-4 space-y-1.5 text-xs text-zinc-300">
               <li className="flex items-center gap-2">
                 <span className="text-amber-400">✓</span> Multi-image product pages
               </li>
@@ -442,14 +490,14 @@ export function HomeVendorCta() {
                 <span className="text-amber-400">✓</span> Admin approval workflow
               </li>
             </ul>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-6 flex flex-wrap gap-3">
               <Link
                 href="/?auth=register"
-                className="rounded-lg bg-amber-500 px-6 py-3 text-sm font-semibold text-zinc-900 transition hover:bg-amber-400"
+                className="rounded-lg bg-amber-500 px-5 py-2.5 text-xs font-semibold text-zinc-900 transition hover:bg-amber-400"
               >
                 Create vendor account
               </Link>
-              <Link href="/contact" className="rounded-lg border border-zinc-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-zinc-800">
+              <Link href="/contact" className="rounded-lg border border-zinc-600 px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-zinc-800">
                 Partner with us
               </Link>
             </div>
@@ -461,39 +509,14 @@ export function HomeVendorCta() {
 }
 
 export function HomeNewsletter() {
-  return (
-    <section className="border-t border-zinc-200 bg-white py-14 dark:border-zinc-800 dark:bg-zinc-950">
-      <div className="mx-auto max-w-7xl px-4">
-        <div className="mx-auto max-w-2xl rounded-2xl border border-zinc-200 bg-gradient-to-b from-amber-50/60 to-white px-8 py-10 text-center dark:border-zinc-800 dark:from-amber-950/25 dark:to-zinc-900">
-          <h2 className="font-serif text-2xl font-semibold text-zinc-900 dark:text-white">New arrivals & vendor spotlights</h2>
-          <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
-            Visit the marketplace for fresh inventory—or open a store and get discovered by shoppers worldwide.
-          </p>
-          <div className="mt-6 flex flex-wrap justify-center gap-3">
-            <Link
-              href="/marketplace"
-              className="rounded-lg bg-zinc-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-zinc-800 dark:bg-amber-500 dark:text-neutral-950 dark:hover:bg-amber-400"
-            >
-              Browse new listings
-            </Link>
-            <Link
-              href="/contact"
-              className="rounded-lg border border-zinc-300 px-5 py-2.5 text-sm font-semibold text-zinc-900 transition hover:bg-zinc-50 dark:border-zinc-600 dark:text-white dark:hover:bg-zinc-800"
-            >
-              Contact support
-            </Link>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
+  return null;
 }
 
 const EXPLORE_FALLBACK = [
-  { title: "Fashion & apparel", sub: "Layers, footwear, accessories", href: "/marketplace", i: 0 },
-  { title: "Home & living", sub: "Furniture, décor, gifts", href: "/marketplace", i: 2 },
-  { title: "Active & outdoors", sub: "Training, travel, essentials", href: "/marketplace", i: 5 },
-  { title: "Beauty & care", sub: "Skincare, fragrance, tools", href: "/marketplace", i: 4 },
+  { title: "Fashion & apparel", sub: "Layers, footwear, accessories", href: "/marketplace", key: "fashion" },
+  { title: "Home & living", sub: "Furniture, décor, gifts", href: "/marketplace", key: "home" },
+  { title: "Active & outdoors", sub: "Training, travel, essentials", href: "/marketplace", key: "sports" },
+  { title: "Beauty & care", sub: "Skincare, fragrance, tools", href: "/marketplace", key: "beauty" },
 ] as const;
 
 /** Shown when the API returns no categories so the home page still has visual entry points. */
@@ -515,7 +538,7 @@ export function HomeExploreFallback() {
             className="group relative min-h-[200px] overflow-hidden rounded-2xl border border-zinc-200 shadow-sm transition hover:border-amber-500/50 hover:shadow-md dark:border-zinc-800"
           >
             <Image
-              src={HOME_CATEGORY_IMAGES[t.i]}
+              src={HOME_CATEGORY_IMAGES[t.key] || HOME_CATEGORY_IMAGES.default}
               alt={t.title}
               fill
               className="object-cover transition duration-500 group-hover:scale-105"

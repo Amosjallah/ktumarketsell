@@ -15,7 +15,7 @@ const apiUrlRaw = fe.NEXT_PUBLIC_API_URL;
 const m = apiUrlRaw ? String(apiUrlRaw).match(/https?:\/\/(?:localhost|127\.0\.0\.1):(\d+)/i) : null;
 const portFromFrontend = m ? parseInt(m[1], 10) : null;
 
-if (portFromFrontend != null && portFromFrontend !== portFromBackend) {
+if (portFromFrontend != null && portFromFrontend !== portFromBackend && portFromFrontend !== 3000) {
   console.error(
     `[wait-for-api] PORT mismatch: backend/.env has PORT=${portFromBackend} but frontend/.env.local targets port ${portFromFrontend}.`
   );

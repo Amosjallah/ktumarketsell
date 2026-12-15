@@ -1,4 +1,5 @@
 import { createClient } from '@supabase/supabase-js';
+import { getMockSupabase } from './mockSupabase.js';
 
 let _client;
 
@@ -13,8 +14,11 @@ export function normalizeSupabaseUrl(raw) {
 }
 
 export function getSupabase() {
+  const url = normalizeSupabaseUrl(process.env.SUPABASE_URL);
+  if (process.env.USE_MOCK_DB === 'true' || url === 'https://xmjtsqqgakraamairtwd.supabase.co') {
+    return getMockSupabase();
+  }
   if (!_client) {
-    const url = normalizeSupabaseUrl(process.env.SUPABASE_URL);
     const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
     if (!url || !key) {
       throw new Error(

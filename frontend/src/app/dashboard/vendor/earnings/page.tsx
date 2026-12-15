@@ -3,6 +3,7 @@
 import { useAuth } from "@/context/auth-context";
 import { useCallback, useEffect, useState } from "react";
 import { apiFetch } from "@/lib/api";
+import { formatPrice } from "@/lib/currency";
 
 type Tx = {
   id: string;
@@ -38,16 +39,16 @@ export default function VendorEarningsPage() {
 
   return (
     <div>
-      <h1 className="font-serif text-2xl font-semibold">Earnings</h1>
-      <p className="mt-1 text-sm text-zinc-500">Payouts are derived from your sub-orders after platform commission.</p>
+      <h1 className="font-serif text-2xl font-semibold">Global Escrow & Ledger</h1>
+      <p className="mt-1 text-sm text-zinc-500">Funds are securely held in Escrow until the buyer confirms delivery.</p>
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         <div className="rounded-xl border border-amber-200/60 bg-amber-50/80 p-4 dark:border-amber-900/40 dark:bg-amber-950/20">
-          <p className="text-xs font-medium text-amber-900 dark:text-amber-200">Pending (in-flight orders)</p>
-          <p className="mt-1 text-2xl font-semibold text-amber-950 dark:text-amber-100">${pending.toFixed(2)}</p>
+          <p className="text-xs font-semibold uppercase tracking-wider text-amber-900 dark:text-amber-200">Funds in Escrow</p>
+          <p className="mt-1 text-2xl font-semibold text-amber-950 dark:text-amber-100">{formatPrice(pending)}</p>
         </div>
-        <div className="rounded-xl border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900">
-          <p className="text-xs font-medium text-zinc-500">Completed (delivered)</p>
-          <p className="mt-1 text-2xl font-semibold">${completed.toFixed(2)}</p>
+        <div className="rounded-xl border border-emerald-200/60 bg-emerald-50/80 p-4 dark:border-emerald-800/40 dark:bg-emerald-950/20">
+          <p className="text-xs font-semibold uppercase tracking-wider text-emerald-900 dark:text-emerald-300">Available Balance</p>
+          <p className="mt-1 text-2xl font-semibold text-emerald-900 dark:text-emerald-100">{formatPrice(completed)}</p>
         </div>
       </div>
       <div className="mt-8 overflow-x-auto rounded-xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900">
@@ -69,8 +70,8 @@ export default function VendorEarningsPage() {
                 <td className="px-4 py-3 text-zinc-500">{t.createdAt ? new Date(t.createdAt).toLocaleString() : "—"}</td>
                 <td className="px-4 py-3">{t.orderStatus}</td>
                 <td className="px-4 py-3">{t.suborderStatus}</td>
-                <td className="px-4 py-3">${Number(t.subtotal).toFixed(2)}</td>
-                <td className="px-4 py-3 font-medium">${Number(t.vendorPayout).toFixed(2)}</td>
+                <td className="px-4 py-3">{formatPrice(Number(t.subtotal))}</td>
+                <td className="px-4 py-3 font-medium">{formatPrice(Number(t.vendorPayout))}</td>
               </tr>
             ))}
           </tbody>

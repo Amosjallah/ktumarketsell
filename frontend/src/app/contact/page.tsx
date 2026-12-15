@@ -81,7 +81,28 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="mt-12">
+      <section className="mt-14 border-t border-zinc-200 pt-12 dark:border-zinc-800">
+        <h2 className="font-serif text-2xl font-semibold text-zinc-900 dark:text-white">Before you email</h2>
+        <ul className="mt-4 list-inside list-disc space-y-2 text-sm text-zinc-600 dark:text-zinc-400">
+          <li>Include your order number, shop name, and what you already tried (e.g. messaged vendor on date).</li>
+          <li>For password issues, use the sign-in screen reset flow first—admins cannot see your password.</li>
+          <li>For harassment or safety concerns, mark the subject line clearly so triage can prioritise.</li>
+        </ul>
+      </section>
+
+      <section className="mt-12 rounded-2xl border border-zinc-200 bg-zinc-50/80 p-8 dark:border-zinc-800 dark:bg-zinc-900/40">
+        <h2 className="font-serif text-xl font-semibold text-zinc-900 dark:text-white">Campus desk & walk-ins</h2>
+        <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+          During peak weeks we host pop-up desks for vendor onboarding and student FAQs. Follow the university events calendar; we
+          post dates on the marketplace banner when confirmed.
+        </p>
+        <p className="mt-4 text-sm text-zinc-500">
+          Can’t wait? Read the <Link href="/about#faq" className="font-semibold text-amber-800 underline dark:text-amber-400">policy FAQ</Link>{" "}
+          or browse <Link href="/marketplace" className="font-semibold text-amber-800 underline dark:text-amber-400">live listings</Link>.
+        </p>
+      </section>
+
+      <section id="faq" className="mt-14 scroll-mt-24 border-t border-zinc-200 pt-12 dark:border-zinc-800">
         <h2 className="font-serif text-2xl font-semibold text-zinc-900 dark:text-white">Common questions</h2>
         <dl className="mt-6 space-y-4">
           {[

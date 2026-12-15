@@ -7,6 +7,6 @@ export const SITE_DESCRIPTION =
 export const SUPPORT_EMAIL = "emarket@ktu.edu.gh";
 
 /** Brand artwork — `public/ktu-e-market-brand.svg` (vector wordmark on dark panel). */
-export const LOGO_BRAND_SRC = "/ktu-e-market-brand.svg";
+export const LOGO_BRAND_SRC = "/ktu-e-market-brand-v2.png";
 export const LOGO_BRAND_WIDTH = 480;
 export const LOGO_BRAND_HEIGHT = 160;

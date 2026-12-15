@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+
 import { SITE_NAME, SITE_NAME_SHORT } from "@/lib/site";
-import { STOCK_IMAGES } from "@/lib/stock-images";
+
 
 export const metadata: Metadata = {
   title: "About us",
@@ -18,16 +19,7 @@ export default function AboutPage() {
         trusted platform.
       </p>
 
-      <div className="relative mt-10 h-48 w-full overflow-hidden rounded-2xl border border-zinc-200 shadow-sm sm:h-56 md:h-64 dark:border-zinc-800">
-        <img
-          src={STOCK_IMAGES.aboutMission}
-          alt="Campus marketplace hero"
-          className="absolute inset-0 h-full w-full object-cover object-center"
-          width={1200}
-          height={400}
-          fetchPriority="high"
-        />
-      </div>
+
 
       <section className="mt-14 border-t border-zinc-200 pt-12 dark:border-zinc-800">
         <h2 className="font-serif text-2xl font-semibold text-zinc-900 dark:text-white">Our mission</h2>
@@ -76,6 +68,69 @@ export default function AboutPage() {
           </Link>
           <Link href="/contact" className="rounded-lg px-5 py-2.5 text-sm font-semibold text-amber-800 hover:underline dark:text-amber-400">
             Contact us
+          </Link>
+        </div>
+      </section>
+
+      <section id="faq" className="mt-16 scroll-mt-24 border-t border-zinc-200 pt-12 dark:border-zinc-800">
+        <h2 className="font-serif text-2xl font-semibold text-zinc-900 dark:text-white">Frequently asked questions</h2>
+        <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+          Quick answers for students, staff, and vendors using {SITE_NAME_SHORT}.
+        </p>
+        <dl className="mt-8 space-y-4">
+          {[
+            {
+              q: "Who can register?",
+              a: "Anyone invited by the deployment can create an account. Institutions may restrict registration to approved email domains—check with your campus IT or marketplace admin.",
+            },
+            {
+              q: "How are vendors vetted?",
+              a: "New shops are reviewed by platform administrators before they appear publicly. You can always see a vendor’s profile and approval status from their shop page.",
+            },
+            {
+              q: "What if an order is wrong or missing?",
+              a: "Start from your Orders page and contact the vendor through Messages. For unresolved issues, email support with your order number so the team can trace the transaction.",
+            },
+            {
+              q: "Is my payment data stored on this site?",
+              a: "Checkout is designed to use your payment provider’s hosted flows where possible. Never share card details over chat—use the official checkout buttons only.",
+            },
+          ].map((item) => (
+            <div key={item.q} className="rounded-xl border border-zinc-200 bg-zinc-50/80 p-4 dark:border-zinc-800 dark:bg-zinc-900/50">
+              <dt className="font-semibold text-zinc-900 dark:text-white">{item.q}</dt>
+              <dd className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">{item.a}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <section id="campus-resources" className="mt-14 scroll-mt-24 border-t border-zinc-200 pt-12 dark:border-zinc-800">
+        <h2 className="font-serif text-2xl font-semibold text-zinc-900 dark:text-white">Campus resources</h2>
+        <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+          Official channels and in-app tools that work together—bookmark this section during orientation.
+        </p>
+        <ul className="mt-6 grid gap-4 sm:grid-cols-2">
+          {[
+            ["Student handbooks", "Follow your faculty’s commerce and safety rules for peer sales and services."],
+            ["IT & accounts", "Use your university email where required; reset passwords only through the sign-in screen."],
+            ["Accessibility", "Prefer keyboard navigation? Every marketplace view is structured with headings and landmarks."],
+            ["Sustainability", "Choose local pickup when offered to cut packaging and last-mile emissions on campus."],
+          ].map(([title, body]) => (
+            <li key={title} className="rounded-xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900">
+              <p className="font-semibold text-zinc-900 dark:text-white">{title}</p>
+              <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">{body}</p>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link href="/orders" className="rounded-lg border border-zinc-300 px-4 py-2 text-sm font-semibold dark:border-zinc-600">
+            View orders
+          </Link>
+          <Link href="/dashboard/messages" className="rounded-lg border border-zinc-300 px-4 py-2 text-sm font-semibold dark:border-zinc-600">
+            Open messages
+          </Link>
+          <Link href="/contact" className="rounded-lg bg-zinc-900 px-4 py-2 text-sm font-semibold text-amber-100 dark:bg-amber-600 dark:text-neutral-950">
+            Escalate to support
           </Link>
         </div>
       </section>

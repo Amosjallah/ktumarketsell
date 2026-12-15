@@ -6,10 +6,11 @@ import { isLoopbackImageUrl } from "@/lib/image-url";
 import { fetchApiOk } from "@/lib/server-fetch";
 import { SITE_NAME, SITE_NAME_SHORT } from "@/lib/site";
 import { SiteLogoMark } from "@/components/site-logo";
+import { ProductCard } from "@/components/product-card";
 
 export const metadata: Metadata = {
-  title: "Shops & marketplaces",
-  description: `${SITE_NAME_SHORT} vendor directory and curated links to major global e-commerce platforms.`,
+  title: "Shops & Vendor Directory",
+  description: `${SITE_NAME_SHORT} campus vendor store directory and shop catalog.`,
 };
 
 /** Always load approved shops at request time so the list is not baked empty at build when the API is down. */
@@ -25,27 +26,24 @@ export type RegisteredStore = {
   user?: { name?: string };
 };
 
-const PARTNER_MARKETPLACES = [
-  { name: "Temu", tag: "Deals & variety", url: "https://www.temu.com", domain: "temu.com" },
-  { name: "Shopify", tag: "Build your store", url: "https://www.shopify.com", domain: "shopify.com" },
-  { name: "Jumia", tag: "Pan-African retail", url: "https://www.jumia.com.gh", domain: "jumia.com.gh" },
-  { name: "Amazon", tag: "Global marketplace", url: "https://www.amazon.com", domain: "amazon.com" },
-  { name: "AliExpress", tag: "International sellers", url: "https://www.aliexpress.com", domain: "aliexpress.com" },
-  { name: "eBay", tag: "Auctions & buy-it-now", url: "https://www.ebay.com", domain: "ebay.com" },
-  { name: "Etsy", tag: "Handmade & vintage", url: "https://www.etsy.com", domain: "etsy.com" },
-  { name: "Konga", tag: "Nigeria online retail", url: "https://www.konga.com", domain: "konga.com" },
-  { name: "Takealot", tag: "South Africa", url: "https://www.takealot.com", domain: "takealot.com" },
-  { name: "Flipkart", tag: "India marketplace", url: "https://www.flipkart.com", domain: "flipkart.com" },
-  { name: "Lazada", tag: "Southeast Asia", url: "https://www.lazada.com", domain: "lazada.com" },
-  { name: "Mercado Libre", tag: "Latin America", url: "https://www.mercadolibre.com", domain: "mercadolibre.com" },
-] as const;
-
 async function fetchStores(): Promise<RegisteredStore[]> {
   const api = getApiBase();
   const res = await fetchApiOk(`${api}/vendors/stores`, { cache: "no-store" });
   if (!res?.ok) return [];
   const data = (await res.json()) as unknown;
   return Array.isArray(data) ? (data as RegisteredStore[]) : [];
+}
+
+async function fetchAllProducts() {
+  const api = getApiBase();
+  const res = await fetchApiOk(`${api}/products?limit=1000`, { next: { revalidate: 30 } });
+  if (!res?.ok) return [];
+  try {
+    const data = await res.json() as { products?: unknown[] };
+    return Array.isArray(data.products) ? data.products : [];
+  } catch {
+    return [];
+  }
 }
 
 function mediaUrl(path: string | null | undefined) {
@@ -56,6 +54,7 @@ function mediaUrl(path: string | null | undefined) {
 
 export default async function ShopsPage() {
   const stores = await fetchStores();
+  const products = await fetchAllProducts();
 
   return (
     <div>
@@ -224,44 +223,29 @@ export default async function ShopsPage() {
         )}
       </section>
 
-      {/* External marketplaces */}
-      <section className="border-t border-zinc-200 bg-gradient-to-b from-zinc-50 to-white py-14 dark:border-zinc-800 dark:from-zinc-950 dark:to-zinc-900 sm:py-16">
-        <div className="mx-auto max-w-7xl px-4">
-          <h2 className="font-serif text-3xl font-semibold text-zinc-900 dark:text-white">Other popular e-commerce sites</h2>
-          <p className="mt-2 max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
-            Educational references — links open in a new tab.{` `}
-            <span className="font-medium text-zinc-800 dark:text-zinc-200">{SITE_NAME_SHORT} is not affiliated with these brands.</span>
-          </p>
-
-          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {PARTNER_MARKETPLACES.map((p) => (
-              <li key={p.domain}>
-                <a
-                  href={p.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-4 rounded-xl border border-zinc-200 bg-white p-4 transition hover:border-sky-500/40 hover:shadow-md dark:border-zinc-800 dark:bg-zinc-950"
-                >
-                  <Image
-                    src={`https://www.google.com/s2/favicons?domain=${encodeURIComponent(p.domain)}&sz=64`}
-                    width={40}
-                    height={40}
-                    alt=""
-                    className="h-10 w-10 shrink-0 rounded-lg bg-zinc-100 p-1 dark:bg-zinc-800"
-                    unoptimized
-                  />
-                  <div className="min-w-0 flex-1">
-                    <p className="font-semibold text-zinc-900 dark:text-white">{p.name}</p>
-                    <p className="truncate text-xs text-zinc-500">{p.tag}</p>
-                  </div>
-                  <span className="text-zinc-400" aria-hidden>
-                    ↗
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
+      {/* All Products on the Site */}
+      <section className="mx-auto max-w-7xl px-4 pb-14 sm:pb-16 border-t border-zinc-200 dark:border-zinc-800 pt-10">
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <h2 className="font-serif text-3xl font-semibold text-zinc-900 dark:text-white">All Products</h2>
+            <p className="mt-2 max-w-2xl text-sm text-zinc-600 dark:text-zinc-400">
+              Browse everything available from our registered vendors.
+            </p>
+          </div>
+          <p className="text-sm font-medium text-zinc-500">{products.length} product{products.length === 1 ? "" : "s"}</p>
         </div>
+        
+        {products.length > 0 ? (
+          <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-2 sm:gap-6 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+            {products.map((p) => (
+              <ProductCard key={(p as { _id: string })._id} product={p as never} />
+            ))}
+          </div>
+        ) : (
+          <div className="mt-10 rounded-xl bg-zinc-50 py-12 text-center dark:bg-zinc-900">
+            <p className="text-sm text-zinc-500">No products available yet.</p>
+          </div>
+        )}
       </section>
 
       {/* CTA */}

@@ -4,6 +4,7 @@ import { useAuth } from "@/context/auth-context";
 import { useCallback, useEffect, useState } from "react";
 import { apiFetch } from "@/lib/api";
 import { toast } from "sonner";
+import { formatPrice } from "@/lib/currency";
 
 type Coupon = {
   _id: string;
@@ -160,7 +161,7 @@ export default function VendorDiscountsPage() {
               <tr key={c._id}>
                 <td className="px-4 py-3 font-mono font-medium">{c.code}</td>
                 <td className="px-4 py-3">{c.discountType}</td>
-                <td className="px-4 py-3">{c.discountType === "percent" ? `${c.discountValue}%` : `$${c.discountValue}`}</td>
+                <td className="px-4 py-3">{c.discountType === "percent" ? `${c.discountValue}%` : formatPrice(c.discountValue)}</td>
                 <td className="px-4 py-3 text-zinc-500">{c.expiresAt ? new Date(c.expiresAt).toLocaleString() : "—"}</td>
                 <td className="px-4 py-3">{c.active ? "Yes" : "No"}</td>
                 <td className="px-4 py-3 text-right">

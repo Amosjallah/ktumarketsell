@@ -9,6 +9,7 @@ export function toLegacy(value) {
   for (const [k, v] of Object.entries(value)) {
     if (k === 'id' && typeof v === 'string') {
       out._id = v;
+      out.id = v;
       continue;
     }
     out[k] = toLegacy(v);

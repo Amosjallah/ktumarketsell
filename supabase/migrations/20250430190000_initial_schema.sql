@@ -55,6 +55,7 @@ CREATE TABLE "Vendor" (
     "approvalStatus" "ApprovalStatus" NOT NULL DEFAULT 'pending',
     "rejectionReason" TEXT NOT NULL DEFAULT '',
     "approvedAt" TIMESTAMP(3),
+    "whatsappNumber" TEXT NOT NULL DEFAULT '',
     "commissionOverridePercent" DOUBLE PRECISION,
     "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
     "updatedAt" TIMESTAMP(3) NOT NULL,

@@ -5,19 +5,26 @@ const links = [
   ["/about", "About"],
   ["/shops", "Shops"],
   ["/marketplace", "Marketplace"],
+  ["/orders", "Orders"],
   ["/wishlist", "Wishlist"],
   ["/cart", "Cart"],
   ["/dashboard", "Dashboard"],
   ["/checkout", "Checkout"],
+  ["/about#faq", "FAQ"],
   ["/contact", "Contact"],
 ] as const;
 
-/** Compact cross-links shown on inner pages (not the marketing home). */
-export function PageQuickNav() {
+type PageQuickNavProps = {
+  /** Tighter spacing on the marketing home so the hero stays primary. */
+  dense?: boolean;
+};
+
+/** Cross-links shown at the top of every page (including home). */
+export function PageQuickNav({ dense }: PageQuickNavProps) {
   return (
     <nav
       aria-label="Quick links"
-      className="flex flex-wrap items-center gap-x-1 gap-y-1 border-b border-zinc-200 pb-3 text-xs font-medium text-zinc-500 dark:border-zinc-800 dark:text-zinc-400"
+      className={`flex flex-wrap items-center gap-x-1 gap-y-1 border-b border-zinc-200 text-xs font-medium text-zinc-500 dark:border-zinc-800 dark:text-zinc-400 ${dense ? "pb-2" : "pb-3"}`}
     >
       {links.map(([href, label], i) => (
         <span key={href} className="inline-flex items-center gap-x-1">

@@ -3,7 +3,8 @@
 import { useAuth } from "@/context/auth-context";
 import Image from "next/image";
 import { useCallback, useEffect, useState } from "react";
-import { apiFetch, apiForm, getPublicOrigin } from "@/lib/api";
+import { apiFetch, apiForm } from "@/lib/api";
+import { formatImageUrl } from "@/lib/image-url";
 import { toast } from "sonner";
 
 type VendorFull = {
@@ -12,6 +13,7 @@ type VendorFull = {
   description: string;
   logo?: string;
   banner?: string;
+  whatsappNumber?: string;
   flatShippingFee?: number;
   shippingPolicy?: string;
   returnPolicy?: string;
@@ -22,6 +24,7 @@ export default function VendorSettingsPage() {
   const [v, setV] = useState<VendorFull | null>(null);
   const [storeName, setStoreName] = useState("");
   const [description, setDescription] = useState("");
+  const [whatsappNumber, setWhatsappNumber] = useState("");
   const [flatShippingFee, setFlatShippingFee] = useState("0");
   const [shippingPolicy, setShippingPolicy] = useState("");
   const [returnPolicy, setReturnPolicy] = useState("");
@@ -34,6 +37,7 @@ export default function VendorSettingsPage() {
       setV(row);
       setStoreName(row.storeName || "");
       setDescription(row.description || "");
+      setWhatsappNumber(row.whatsappNumber || "");
       setFlatShippingFee(String(row.flatShippingFee ?? 0));
       setShippingPolicy(row.shippingPolicy || "");
       setReturnPolicy(row.returnPolicy || "");
@@ -44,8 +48,6 @@ export default function VendorSettingsPage() {
     load();
   }, [load]);
 
-  const base = getPublicOrigin();
-
   const saveText = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!token) return;
@@ -55,6 +57,7 @@ export default function VendorSettingsPage() {
         body: JSON.stringify({
           storeName,
           description,
+          whatsappNumber,
           flatShippingFee: Number(flatShippingFee) || 0,
           shippingPolicy,
           returnPolicy,
@@ -93,7 +96,7 @@ export default function VendorSettingsPage() {
   return (
     <div>
       <h1 className="font-serif text-2xl font-semibold">Store settings</h1>
-      <p className="mt-1 text-sm text-zinc-500">Store name, branding, shipping fee, and policies.</p>
+      <p className="mt-1 text-sm text-zinc-500">Store name, WhatsApp contact, branding, shipping fee, and policies.</p>
 
       <form onSubmit={saveText} className="mt-8 max-w-xl space-y-4 rounded-xl border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900">
         <h2 className="text-sm font-semibold">Store details</h2>
@@ -115,7 +118,22 @@ export default function VendorSettingsPage() {
           />
         </div>
         <div>
-          <label className="text-xs text-zinc-500">Flat shipping fee (USD)</label>
+          <label className="flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-400">
+            <span>📱 WhatsApp Number (for receiving customer order receipts)</span>
+          </label>
+          <input
+            type="tel"
+            value={whatsappNumber}
+            onChange={(e) => setWhatsappNumber(e.target.value)}
+            placeholder="e.g. 0241234567 or +233241234567"
+            className="mt-1 w-full rounded-lg border border-emerald-300 bg-emerald-50/30 px-3 py-2 text-sm text-zinc-900 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 dark:border-emerald-800 dark:bg-emerald-950/20 dark:text-white"
+          />
+          <p className="mt-1 text-xs text-zinc-400">
+            When buyers select &ldquo;Pay on Delivery&rdquo;, order receipts will be sent straight to this WhatsApp number.
+          </p>
+        </div>
+        <div>
+          <label className="text-xs text-zinc-500">Flat shipping fee (GH₵)</label>
           <input
             type="number"
             step="0.01"
@@ -155,7 +173,7 @@ export default function VendorSettingsPage() {
           <p className="text-xs text-zinc-500">
             Current logo:{" "}
             <Image
-              src={`${base}${v.logo}`}
+              src={formatImageUrl(v.logo)}
               alt=""
               width={48}
               height={48}
@@ -168,7 +186,7 @@ export default function VendorSettingsPage() {
           <p className="text-xs text-zinc-500">
             Current banner:{" "}
             <Image
-              src={`${base}${v.banner}`}
+              src={formatImageUrl(v.banner)}
               alt=""
               width={320}
               height={80}

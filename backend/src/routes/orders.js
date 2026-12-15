@@ -1,8 +1,10 @@
 import express from 'express';
 import { getSupabase } from '../lib/supabase.js';
+import { newId } from '../lib/ids.js';
 import { protect, allowRoles } from '../middleware/auth.js';
 import { loadVendor } from '../middleware/vendor.js';
 import { formatOrderResponse, normalizeOrder } from '../utils/orderFormat.js';
+import { notifyVendorDeliveryConfirmed } from '../utils/notifyVendors.js';
 
 const router = express.Router();
 
@@ -19,7 +21,8 @@ async function fetchOrderFull(sb, orderId) {
       User(name, email),
       OrderSuborder(
         *,
-        OrderLineItem(*)
+        OrderLineItem(*),
+        Vendor(*)
       )
     `
     )
@@ -40,7 +43,8 @@ router.get('/vendor/order/:orderId', protect, allowRoles('vendor'), loadVendor, 
       User(name, email, phone),
       OrderSuborder(
         *,
-        OrderLineItem(*)
+        OrderLineItem(*),
+        Vendor(*)
       )
     `
     )
@@ -65,7 +69,8 @@ router.get('/my', protect, async (req, res) => {
       User(name, email),
       OrderSuborder(
         *,
-        OrderLineItem(*)
+        OrderLineItem(*),
+        Vendor(*)
       )
     `
     )
@@ -92,6 +97,32 @@ router.get('/my/:orderId', protect, async (req, res) => {
   }
 });
 
+router.get('/public/:orderNumber', async (req, res) => {
+  try {
+    const sb = getSupabase();
+    const { data: order, error } = await sb
+      .from('Order')
+      .select(
+        `
+        *,
+        User(name, email),
+        OrderSuborder(
+          *,
+          OrderLineItem(*),
+          Vendor(*)
+        )
+      `
+      )
+      .eq('orderNumber', req.params.orderNumber)
+      .maybeSingle();
+    if (error || !order) return res.status(404).json({ message: 'Order not found' });
+    const o = normalizeOrder(order);
+    res.json({ order: formatOrderResponse(o) });
+  } catch (e) {
+    res.status(500).json({ message: e.message || 'Server error' });
+  }
+});
+
 router.get('/number/:orderNumber', protect, async (req, res) => {
   const sb = getSupabase();
   const { data: order, error } = await sb
@@ -102,7 +133,8 @@ router.get('/number/:orderNumber', protect, async (req, res) => {
       User(name, email),
       OrderSuborder(
         *,
-        OrderLineItem(*)
+        OrderLineItem(*),
+        Vendor(*)
       )
     `
     )
@@ -115,6 +147,43 @@ router.get('/number/:orderNumber', protect, async (req, res) => {
     return res.status(403).json({ message: 'Forbidden' });
   }
   res.json(formatOrderResponse(o));
+});
+
+router.post('/my/:orderId/confirm-receipt', protect, async (req, res) => {
+  const sb = getSupabase();
+  const { data: order, error: oe } = await sb
+    .from('Order')
+    .select('*, OrderSuborder(*)')
+    .eq('id', req.params.orderId)
+    .maybeSingle();
+  if (oe || !order) return res.status(404).json({ message: 'Order not found' });
+  if (String(order.userId) !== String(req.user._id)) {
+    return res.status(403).json({ message: 'Forbidden' });
+  }
+
+  // Release escrow by setting all suborders to 'delivered'
+  const subs = order.OrderSuborder || [];
+  let updatedAny = false;
+  for (const sub of subs) {
+    if (sub.status !== 'delivered' && sub.status !== 'cancelled') {
+      await sb.from('OrderSuborder').update({ status: 'delivered' }).eq('id', sub.id);
+      updatedAny = true;
+
+      // Notify vendor that delivery was confirmed and escrow released
+      try {
+        await notifyVendorDeliveryConfirmed(sb, order.id, order.orderNumber, sub.vendorId);
+      } catch (e) {
+        console.error('Failed to notify vendor of delivery confirmation:', e);
+      }
+    }
+  }
+
+  if (updatedAny) {
+    await sb.from('Order').update({ status: 'delivered', updatedAt: nowIso() }).eq('id', order.id);
+  }
+
+  const updated = await fetchOrderFull(sb, order.id);
+  res.json({ message: 'Escrow released! Vendor paid.', order: formatOrderResponse(updated) });
 });
 
 router.get('/vendor', protect, allowRoles('vendor'), loadVendor, async (req, res) => {
@@ -160,19 +229,22 @@ router.patch(
       .eq('id', req.params.orderId)
       .maybeSingle();
     if (oe || !order) return res.status(404).json({ message: 'Order not found' });
-    const subs = order.OrderSuborder || [];
-    if (!['paid', 'processing', 'shipped'].includes(order.status)) {
-      return res.status(400).json({ message: 'Order cannot be updated' });
+    
+    if (['delivered', 'cancelled'].includes(order.status)) {
+      return res.status(400).json({ message: 'Order is already completed or cancelled.' });
     }
 
+    const subs = order.OrderSuborder || [];
     const sub = subs.find((s) => s.vendorId === req.vendorProfile._id);
-    if (!sub) return res.status(404).json({ message: 'Sub-order not found' });
+    if (!sub) return res.status(404).json({ message: 'Sub-order for your store not found' });
 
     const { error: ue } = await sb.from('OrderSuborder').update({ status }).eq('id', sub.id);
     if (ue) return res.status(400).json({ message: ue.message });
 
     let newOrderStatus = order.status;
-    if (order.status === 'paid' && status === 'processing') newOrderStatus = 'processing';
+    if ((order.status === 'paid' || order.status === 'pending' || order.status === 'placed') && status === 'processing') {
+      newOrderStatus = 'processing';
+    }
     if (status === 'shipped') newOrderStatus = 'shipped';
     if (status === 'delivered') {
       const { data: refreshed } = await sb.from('OrderSuborder').select('*').eq('orderId', order.id);
@@ -186,6 +258,22 @@ router.patch(
     }
 
     await sb.from('Order').update({ status: newOrderStatus, updatedAt: nowIso() }).eq('id', order.id);
+
+    // Notify Customer about status update
+    try {
+      await sb.from('Notification').insert({
+        id: newId(),
+        userId: order.userId,
+        title: `Order Update #${order.orderNumber}`,
+        message: `Vendor '${req.vendorProfile.storeName}' updated your order status to ${status.toUpperCase()}.`,
+        type: 'order_status',
+        meta: { orderId: order.id, orderNumber: order.orderNumber, status },
+        createdAt: nowIso(),
+        updatedAt: nowIso(),
+      });
+    } catch (notifErr) {
+      console.error('Failed to notify customer:', notifErr);
+    }
 
     const updated = await fetchOrderFull(sb, order.id);
     res.json(formatOrderResponse(updated));

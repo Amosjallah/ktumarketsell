@@ -2,13 +2,16 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
+import { useState, useEffect, useCallback } from "react";
 import { useAuth } from "@/context/auth-context";
+import { apiFetch } from "@/lib/api";
 
 const items: { href: string; label: string }[] = [
   { href: "/dashboard/vendor", label: "Dashboard Overview" },
+  { href: "/dashboard/vendor/reports", label: "Reports & Analytics" },
   { href: "/dashboard/vendor/products", label: "Products" },
   { href: "/dashboard/vendor/orders", label: "Orders" },
-  { href: "/dashboard/vendor/earnings", label: "Earnings" },
+  { href: "/dashboard/vendor/earnings", label: "Escrow & Ledger" },
   { href: "/dashboard/vendor/customers", label: "Customers" },
   { href: "/dashboard/vendor/settings", label: "Store Settings" },
   { href: "/dashboard/vendor/discounts", label: "Discounts" },
@@ -19,7 +22,26 @@ const items: { href: string; label: string }[] = [
 export function VendorSidebar() {
   const pathname = usePathname();
   const router = useRouter();
-  const { logout, vendor } = useAuth();
+  const { logout, vendor, token } = useAuth();
+  const [unreadCount, setUnreadCount] = useState<number>(0);
+
+  const fetchUnreadCount = useCallback(() => {
+    if (!token) return;
+    apiFetch<{ count: number }>("/notifications/unread-count", { token })
+      .then((res) => setUnreadCount(res?.count || 0))
+      .catch(() => setUnreadCount(0));
+  }, [token]);
+
+  useEffect(() => {
+    fetchUnreadCount();
+    const interval = setInterval(fetchUnreadCount, 30000);
+    const handleUpdate = () => fetchUnreadCount();
+    window.addEventListener("notifications-updated", handleUpdate);
+    return () => {
+      clearInterval(interval);
+      window.removeEventListener("notifications-updated", handleUpdate);
+    };
+  }, [fetchUnreadCount]);
 
   return (
     <aside className="flex w-56 shrink-0 flex-col border-r border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-950">
@@ -34,17 +56,23 @@ export function VendorSidebar() {
             href === "/dashboard/vendor"
               ? pathname === "/dashboard/vendor"
               : pathname === href || pathname.startsWith(`${href}/`);
+          const isNotificationLink = href === "/dashboard/vendor/notifications";
           return (
             <Link
               key={href}
               href={href}
-              className={`rounded-lg px-3 py-2 text-sm transition ${
+              className={`flex items-center justify-between rounded-lg px-3 py-2 text-sm transition ${
                 active
                   ? "bg-amber-100 font-medium text-amber-950 dark:bg-amber-950/40 dark:text-amber-100"
                   : "text-zinc-600 hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-zinc-900"
               }`}
             >
-              {label}
+              <span>{label}</span>
+              {isNotificationLink && unreadCount > 0 && (
+                <span className="rounded-full bg-amber-500 px-2 py-0.5 text-[10px] font-black text-white dark:bg-amber-600">
+                  {unreadCount}
+                </span>
+              )}
             </Link>
           );
         })}

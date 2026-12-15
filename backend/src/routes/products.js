@@ -36,7 +36,7 @@ router.get('/', optionalAuth, async (req, res) => {
   const sb = getSupabase();
   const { data: approvedVendors } = await sb.from('Vendor').select('id').eq('approvalStatus', 'approved');
   const vendorIds = (approvedVendors || []).map((v) => v.id);
-  const { page: pageNum, limit: lim, skip } = parsePagination(req.query, 12, 48);
+  const { page: pageNum, limit: lim, skip } = parsePagination(req.query, 12, 1000);
   if (!vendorIds.length) {
     return res.json({
       products: [],
@@ -163,23 +163,48 @@ router.get('/by-id/:id', optionalAuth, async (req, res) => {
 
 router.get('/:vendorSlug/:productSlug', optionalAuth, async (req, res) => {
   const sb = getSupabase();
+  const { vendorSlug, productSlug } = req.params;
+
+  let product = null;
+
+  // 1. Try matching by vendor.slug + product.slug
   const { data: vendor } = await sb
     .from('Vendor')
     .select('id')
-    .eq('slug', req.params.vendorSlug)
-    .eq('approvalStatus', 'approved')
+    .eq('slug', vendorSlug)
     .maybeSingle();
-  if (!vendor) return res.status(404).json({ message: 'Store not found' });
 
-  const { data: product, error } = await sb
-    .from('Product')
-    .select('*, Vendor(*), Category(*)')
-    .eq('vendorId', vendor.id)
-    .eq('slug', req.params.productSlug)
-    .eq('active', true)
-    .maybeSingle();
-  if (error) return res.status(500).json({ message: error.message });
+  if (vendor) {
+    const { data: p } = await sb
+      .from('Product')
+      .select('*, Vendor(*), Category(*)')
+      .eq('vendorId', vendor.id)
+      .eq('slug', productSlug)
+      .maybeSingle();
+    if (p) product = p;
+  }
+
+  // 2. Fallback: try finding by product.slug or product.id directly
+  if (!product) {
+    const { data: pBySlug } = await sb
+      .from('Product')
+      .select('*, Vendor(*), Category(*)')
+      .eq('slug', productSlug)
+      .maybeSingle();
+
+    const { data: pById } = pBySlug
+      ? { data: null }
+      : await sb
+          .from('Product')
+          .select('*, Vendor(*), Category(*)')
+          .eq('id', productSlug)
+          .maybeSingle();
+
+    product = pBySlug || pById;
+  }
+
   if (!product) return res.status(404).json({ message: 'Product not found' });
+
   const row = {
     ...product,
     vendor: product.Vendor,
@@ -196,18 +221,55 @@ router.post(
   allowRoles('vendor'),
   loadVendor,
   requireApprovedVendor,
-  upload.array('images', 8),
+  upload.array('images', 20),
   async (req, res) => {
     const v = req.vendorProfile;
-    const { title, description, price, compareAtPrice, stock, category, sku, featured } = req.body;
+    const { title, description, price, compareAtPrice, stock, category, sku, featured, variants } = req.body;
     if (!title?.trim() || price == null || !category) {
       return res.status(400).json({ message: 'title, price, category required' });
     }
     const sb = getSupabase();
-    const { data: cat, error: ce } = await sb.from('Category').select('id').eq('id', category).maybeSingle();
-    if (ce || !cat) return res.status(400).json({ message: 'Invalid category' });
+    
+    // Resolve Category by ID, slug, or name
+    const { data: byId } = await sb.from('Category').select('id').eq('id', category).maybeSingle();
+    const { data: bySlug } = byId ? { data: null } : await sb.from('Category').select('id').eq('slug', String(category).toLowerCase()).maybeSingle();
+    const { data: byName } = (byId || bySlug) ? { data: null } : await sb.from('Category').select('id').ilike('name', String(category)).maybeSingle();
+    const cat = byId || bySlug || byName;
+    
+    let resolvedCategoryId = null;
+    if (cat) {
+      resolvedCategoryId = cat.id;
+    } else {
+      const { data: firstCat } = await sb.from('Category').select('id').limit(1).maybeSingle();
+      if (!firstCat) return res.status(400).json({ message: 'Invalid category' });
+      resolvedCategoryId = firstCat.id;
+    }
 
-    const images = (req.files || []).map((f) => `/uploads/${f.filename}`);
+    let parsedVariants = [];
+    if (variants) {
+      try {
+        parsedVariants = typeof variants === 'string' ? JSON.parse(variants) : variants;
+        if (!Array.isArray(parsedVariants)) parsedVariants = [];
+      } catch (e) {}
+    }
+
+    let images = (req.files || []).map((f) => `/uploads/${f.filename}`);
+    if (!images.length && req.body.images) {
+      try {
+        const parsed = typeof req.body.images === 'string' ? JSON.parse(req.body.images) : req.body.images;
+        if (Array.isArray(parsed) && parsed.length) images = parsed;
+        else if (typeof req.body.images === 'string' && req.body.images.trim()) images = [req.body.images.trim()];
+      } catch (e) {
+        if (typeof req.body.images === 'string' && req.body.images.trim()) images = [req.body.images.trim()];
+      }
+    }
+    if (!images.length && req.body.image) {
+      images = [String(req.body.image).trim()];
+    }
+    if (!images.length) {
+      images = ['https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80'];
+    }
+
     const id = newId();
     const ts = nowIso();
     const { data: created, error } = await sb
@@ -215,7 +277,7 @@ router.post(
       .insert({
         id,
         vendorId: v._id,
-        categoryId: cat.id,
+        categoryId: resolvedCategoryId,
         title: title.trim(),
         slug: `tmp-${Date.now()}`,
         description: description || '',
@@ -224,7 +286,12 @@ router.post(
         stock: Number(stock) || 0,
         sku: sku || '',
         images,
+        variants: parsedVariants,
         featured: featured === true || featured === 'true',
+        active: true,
+        averageRating: 0,
+        reviewCount: 0,
+        createdAt: ts,
         updatedAt: ts,
       })
       .select('*')
@@ -256,7 +323,7 @@ router.patch(
   protect,
   allowRoles('vendor', 'admin'),
   loadVendor,
-  upload.array('images', 8),
+  upload.array('images', 20),
   async (req, res) => {
     const sb = getSupabase();
     const { data: existing, error: fe } = await sb.from('Product').select('*').eq('id', req.params.id).maybeSingle();
@@ -285,9 +352,27 @@ router.patch(
       updates.title = body.title.trim();
       updates.slug = `${slugify(body.title.trim())}-${existing.id.slice(-6)}`;
     }
+    if (body.variants !== undefined) {
+      try {
+        let parsedVariants = typeof body.variants === 'string' ? JSON.parse(body.variants) : body.variants;
+        if (!Array.isArray(parsedVariants)) parsedVariants = [];
+        updates.variants = parsedVariants;
+      } catch (e) {
+        updates.variants = [];
+      }
+    }
+    if (body.images !== undefined) {
+      try {
+        let parsedImages = typeof body.images === 'string' ? JSON.parse(body.images) : body.images;
+        if (Array.isArray(parsedImages)) {
+          updates.images = parsedImages;
+        }
+      } catch (e) {}
+    }
     if (req.files?.length) {
       const newImages = req.files.map((f) => `/uploads/${f.filename}`);
-      updates.images = [...(existing.images || []), ...newImages].slice(0, 10);
+      const baseImgs = updates.images || existing.images || [];
+      updates.images = [...baseImgs, ...newImages].slice(0, 10);
     }
 
     const { data: product, error } = await sb

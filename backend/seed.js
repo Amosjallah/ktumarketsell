@@ -43,24 +43,16 @@ async function seed() {
 
   const ts = nowIso();
   const adminId = newId();
-  const vendorUserId = newId();
   const customerId = newId();
 
+  // 1. Create Base Users (Admin & Customer)
   await sb.from('User').insert([
     {
       id: adminId,
       name: 'Admin User',
       email: 'admin@ktu-emarket.local',
-      password: await hash('Admin123!'),
+      password: await hash('Admin12345!'),
       role: 'admin',
-      updatedAt: ts,
-    },
-    {
-      id: vendorUserId,
-      name: 'Luxe Goods Co.',
-      email: 'vendor@ktu-emarket.local',
-      password: await hash('Vendor123!'),
-      role: 'vendor',
       updatedAt: ts,
     },
     {
@@ -73,62 +65,164 @@ async function seed() {
     },
   ]);
 
-  const vendorId = newId();
-  await sb.from('Vendor').insert({
-    id: vendorId,
-    userId: vendorUserId,
-    storeName: 'Luxe Goods Co.',
-    slug: `${slugify('Luxe Goods Co.')}-${vendorUserId.slice(-6)}`,
-    description: 'Premium curated products for modern living.',
-    approvalStatus: 'approved',
-    approvedAt: ts,
-    updatedAt: ts,
-  });
+  // 2. Create 5 Vendors
+  const vendorStores = [
+    { name: 'Luxe Goods Co.', email: 'luxe@ktu-emarket.local', desc: 'Premium curated products for modern living.' },
+    { name: 'Tech Haven', email: 'tech@ktu-emarket.local', desc: 'Your one-stop shop for electronics.' },
+    { name: 'Campus Essentials', email: 'campus@ktu-emarket.local', desc: 'Everything you need for student life.' },
+    { name: 'Fashion Forward', email: 'fashion@ktu-emarket.local', desc: 'Trendy apparel and accessories.' },
+    { name: 'Daily Needs', email: 'daily@ktu-emarket.local', desc: 'Groceries, snacks, and daily items.' },
+  ];
 
-  const catIds = [newId(), newId(), newId()];
-  await sb.from('Category').insert([
-    { id: catIds[0], name: 'Electronics', slug: 'electronics', description: 'Gadgets and tech' },
-    { id: catIds[1], name: 'Fashion', slug: 'fashion', description: 'Apparel and accessories' },
-    { id: catIds[2], name: 'Home', slug: 'home', description: 'Home and living' },
-  ]);
+  const vendors = [];
+  for (const store of vendorStores) {
+    const userId = newId();
+    await sb.from('User').insert({
+      id: userId,
+      name: store.name,
+      email: store.email,
+      password: await hash('Vendor123!'),
+      role: 'vendor',
+      updatedAt: ts,
+    });
 
-  const productsData = [
+    const vendorId = newId();
+    await sb.from('Vendor').insert({
+      id: vendorId,
+      userId: userId,
+      storeName: store.name,
+      slug: `${slugify(store.name)}-${userId.slice(-6)}`,
+      description: store.desc,
+      approvalStatus: 'approved',
+      approvedAt: ts,
+      updatedAt: ts,
+    });
+    vendors.push({ id: vendorId, name: store.name });
+  }
+
+  // 3. Create Categories
+  const categories = [
+    { name: 'Electronics', image: '/images/categories/electronics.png', description: 'Gadgets, laptops, and tech accessories' },
+    { name: 'Fashion', image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80', description: 'Apparel, shoes, and accessories' },
+    { name: 'Home & Living', image: '/images/categories/home.png', description: 'Home decor, appliances, and living essentials' },
+    { name: 'Textbooks & Study Materials', image: 'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80', description: 'Academic books, notes, past questions, and study guides' },
+    { name: 'Food & Snacks', image: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80', description: 'Homemade meals, snacks, pastries, and beverages' },
+    { name: 'Campus Services', image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80', description: 'Tutoring, printing, laundry, and other student services' },
+    { name: 'Sports & Fitness', image: 'https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80', description: 'Sports gear, gym accessories, and fitness equipment' },
+    { name: 'Beauty & Personal Care', image: '/images/categories/beauty.png', description: 'Skincare, haircare, grooming, and wellness products' },
+    { name: 'Stationery & Supplies', image: 'https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80', description: 'Pens, notebooks, art supplies, and office materials' },
+    { name: 'Phones & Accessories', image: '/images/categories/phones.png', description: 'Smartphones, cases, chargers, and mobile accessories' },
+    { name: 'Furniture & Dorm Essentials', image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80', description: 'Bedding, mini-fridges, storage, and dorm room necessities' }
+  ];
+
+  const catRecords = categories.map(c => ({ id: newId(), ...c }));
+  await sb.from('Category').insert(
+    catRecords.map(c => ({
+      id: c.id, name: c.name, slug: slugify(c.name), description: c.description, image: c.image
+    }))
+  );
+
+  // 4. Create Rich Products
+  const productTemplates = [
     {
-      categoryId: catIds[0],
-      title: 'Wireless Noise-Canceling Headphones',
-      description: 'Studio-grade sound with 40h battery life.',
-      price: 199.99,
-      compareAtPrice: 249.99,
+      title: "Ghana National Team Jersey Men's Quick-Dry T-Shirt - Casual Athletic Top",
+      description: "Black Star Pattern Ghanaian Cultural Symbol Authentic Fan Style Training Competition Wear - Comfortable Breathable All-Season Casual Athletic Wear.",
+      catName: 'Fashion',
+      images: [
+        "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80", 
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=800&q=80"
+      ],
+      price: 85,
+      compareAtPrice: 125,
+      variants: () => [
+        { id: newId(), name: "Size", value: "M" },
+        { id: newId(), name: "Size", value: "L" },
+        { id: newId(), name: "Size", value: "XL", price: 5 },
+        { id: newId(), name: "Color", value: "White", image: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80" },
+        { id: newId(), name: "Color", value: "Black", image: "https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=800&q=80" }
+      ]
+    },
+    {
+      title: "Nordic Luxury Household Chairs, Minimalist Backrest Dining Chair",
+      description: "Perfect for restaurant, private rooms, banquet, or dining. Sleek Nordic design with premium materials. Exquisite craftsmanship and comfort.",
+      catName: 'Home',
+      images: [
+        "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80", 
+        "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1592078615290-033ee584e267?auto=format&fit=crop&w=800&q=80"
+      ],
+      price: 239,
+      compareAtPrice: 479,
+      variants: () => [
+        { id: newId(), name: "Color", value: "Grey Wood", image: "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80" },
+        { id: newId(), name: "Color", value: "Classic Orange", image: "https://images.unsplash.com/photo-1592078615290-033ee584e267?auto=format&fit=crop&w=800&q=80" },
+      ]
+    },
+    {
+      title: "Wireless Noise Cancelling Over-Ear Headphones Pro",
+      description: "Immersive sound experience with active noise cancellation and 30-hour battery life. Includes premium carrying case.",
+      catName: 'Electronics',
+      images: [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=80"
+      ],
+      price: 150,
+      compareAtPrice: 200,
+      variants: () => [
+        { id: newId(), name: "Color", value: "Silver", image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80" },
+        { id: newId(), name: "Color", value: "Midnight Black", image: "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=800&q=80" }
+      ]
+    }
+  ];
+
+  const productsData = [];
+  
+  // Add the curated templates first
+  for (const tpl of productTemplates) {
+    const cat = catRecords.find(c => c.name === tpl.catName) || catRecords[0];
+    const vendor = vendors[Math.floor(Math.random() * vendors.length)];
+    productsData.push({
+      vendorId: vendor.id,
+      categoryId: cat.id,
+      title: tpl.title,
+      description: tpl.description,
+      price: tpl.price,
+      compareAtPrice: tpl.compareAtPrice,
       stock: 50,
       featured: true,
-      images: [],
-    },
-    {
-      categoryId: catIds[1],
-      title: 'Merino Wool Crewneck',
-      description: 'Ultra-soft sustainable wool.',
-      price: 89,
-      stock: 120,
-      featured: true,
-      images: [],
-    },
-    {
-      categoryId: catIds[2],
-      title: 'Minimal Ceramic Table Lamp',
-      description: 'Warm ambient lighting for any room.',
-      price: 65,
-      stock: 30,
-      featured: false,
-      images: [],
-    },
-  ];
+      images: tpl.images,
+      variants: tpl.variants()
+    });
+  }
+
+  // Generate additional generic products to fill out the catalog
+  for (let v = 0; v < vendors.length; v++) {
+    for (let p = 0; p < 7; p++) {
+      const cat = catRecords[Math.floor(Math.random() * catRecords.length)];
+      const img = cat.image || 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80';
+      productsData.push({
+        vendorId: vendors[v].id,
+        categoryId: cat.id,
+        title: `Premium Authentic ${cat.name} Masterpiece by ${vendors[v].name} - Model ${p + 1}X`,
+        description: `Experience the finest ${cat.name.toLowerCase()} curated specially by ${vendors[v].name}. Features high-quality materials, extensive durability testing, and an elegant modern design perfect for any lifestyle.`,
+        price: Math.floor(Math.random() * 300) + 20,
+        compareAtPrice: Math.random() > 0.6 ? Math.floor(Math.random() * 400) + 350 : null,
+        stock: Math.floor(Math.random() * 50) + 10,
+        featured: Math.random() > 0.8,
+        images: [cat.image || img],
+        variants: []
+      });
+    }
+  }
 
   for (const p of productsData) {
     const pid = newId();
     const tmpSlug = `tmp-${Date.now()}-${Math.random().toString(36).slice(2)}`;
     await sb.from('Product').insert({
       id: pid,
-      vendorId,
+      vendorId: p.vendorId,
       categoryId: p.categoryId,
       title: p.title,
       slug: tmpSlug,
@@ -138,12 +232,14 @@ async function seed() {
       stock: p.stock,
       featured: p.featured,
       images: p.images,
+      variants: p.variants || [],
       updatedAt: ts,
     });
     const slug = `${slugify(p.title)}-${pid.slice(-6)}`;
     await sb.from('Product').update({ slug, updatedAt: nowIso() }).eq('id', pid);
   }
 
+  // 5. Coupon
   await sb.from('Coupon').insert({
     id: newId(),
     code: 'WELCOME10',
@@ -155,12 +251,13 @@ async function seed() {
     updatedAt: ts,
   });
 
-  const { data: vrow } = await sb.from('Vendor').select('slug').eq('id', vendorId).single();
-  console.log('Seed complete.');
-  console.log('Admin: admin@ktu-emarket.local / Admin123!');
-  console.log('Vendor: vendor@ktu-emarket.local / Vendor123!');
+  console.log('--- SEED COMPLETE ---');
+  console.log('Admin: admin@ktu-emarket.local / Admin12345!');
   console.log('Customer: customer@ktu-emarket.local / Customer123!');
-  console.log('Vendor slug:', vrow?.slug);
+  console.log('--- VENDOR LOGINS (Password for all: Vendor123!) ---');
+  for (const store of vendorStores) {
+    console.log(`Store: ${store.name} | Email: ${store.email}`);
+  }
 }
 
 seed().catch((e) => {

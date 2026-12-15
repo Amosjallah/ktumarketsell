@@ -27,8 +27,16 @@ export async function apiFetch<T>(
     headers.set("Content-Type", "application/json");
   }
   let authToken: string | null | undefined = options?.token as string | null | undefined;
-  if (authToken === undefined && typeof window !== "undefined") {
-    authToken = localStorage.getItem("token");
+  if (typeof window !== "undefined") {
+    if (authToken === undefined) {
+      authToken = localStorage.getItem("token");
+    }
+    let sid = localStorage.getItem("sessionId");
+    if (!sid) {
+      sid = crypto.randomUUID();
+      localStorage.setItem("sessionId", sid);
+    }
+    headers.set("x-session-id", sid);
   }
   if (authToken) headers.set("Authorization", `Bearer ${authToken}`);
 
@@ -62,6 +70,14 @@ export async function apiForm<T>(
   const t = token ?? (typeof window !== "undefined" ? localStorage.getItem("token") : null);
   const headers = new Headers();
   if (t) headers.set("Authorization", `Bearer ${t}`);
+  if (typeof window !== "undefined") {
+    let sid = localStorage.getItem("sessionId");
+    if (!sid) {
+      sid = crypto.randomUUID();
+      localStorage.setItem("sessionId", sid);
+    }
+    headers.set("x-session-id", sid);
+  }
 
   let res: Response;
   try {

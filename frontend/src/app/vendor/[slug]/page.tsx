@@ -77,7 +77,7 @@ export default async function VendorStorePage({ params }: { params: Promise<{ sl
           </div>
         )}
       </div>
-      <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4">
         {(Array.isArray(products) ? products : []).map((p) => (
           <ProductCard key={(p as { _id: string })._id} product={p as never} />
         ))}

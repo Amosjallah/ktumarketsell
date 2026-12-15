@@ -8,6 +8,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import fs from 'fs';
 import { getSupabase } from './lib/supabase.js';
+import { apiGeneralLimiter } from './middleware/rateLimit.js';
 
 import authRoutes from './routes/auth.js';
 import categoryRoutes from './routes/categories.js';
@@ -22,6 +23,8 @@ import couponRoutes from './routes/coupons.js';
 import notificationRoutes from './routes/notifications.js';
 import messageRoutes from './routes/messages.js';
 import adminRoutes from './routes/admin.js';
+import aiRoutes from './routes/ai.js';
+import reportRoutes from './routes/reports.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const uploadDir = process.env.UPLOAD_DIR || path.join(__dirname, '../uploads');
@@ -56,7 +59,25 @@ function isLocalDevOrigin(origin) {
 
 const allowedOrigins = corsAllowedOrigins();
 
-app.use(helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' } }));
+if (process.env.TRUST_PROXY === '1') {
+  app.set('trust proxy', 1);
+}
+
+app.use(
+  helmet({
+    crossOriginResourcePolicy: { policy: 'cross-origin' },
+    contentSecurityPolicy: false,
+    frameguard: { action: 'deny' },
+    hidePoweredBy: true,
+    noSniff: true,
+    referrerPolicy: { policy: 'strict-origin-when-cross-origin' },
+    permittedCrossDomainPolicies: { permittedPolicies: 'none' },
+    hsts:
+      process.env.NODE_ENV === 'production' && process.env.ENABLE_HSTS === '1'
+        ? { maxAge: 31536000, includeSubDomains: true, preload: false }
+        : false,
+  })
+);
 app.use(
   cors({
     origin(origin, callback) {
@@ -72,7 +93,15 @@ app.use(
   })
 );
 app.use(morgan('dev'));
-app.use(express.json({ limit: '2mb' }));
+app.use(
+  express.json({
+    limit: '2mb',
+    verify: (req, _res, buf) => {
+      req.rawBody = buf;
+    },
+  })
+);
+app.use('/api', apiGeneralLimiter);
 
 app.use('/uploads', express.static(uploadDir));
 
@@ -89,6 +118,8 @@ app.use('/api/coupons', couponRoutes);
 app.use('/api/notifications', notificationRoutes);
 app.use('/api/messages', messageRoutes);
 app.use('/api/admin', adminRoutes);
+app.use('/api/ai', aiRoutes);
+app.use('/api/reports', reportRoutes);
 
 app.get('/api/health', (_req, res) => res.json({ ok: true, name: 'KTU E-MARKET API' }));
 
@@ -105,9 +136,21 @@ const PORT = Number(process.env.PORT) || 5000;
 
 async function start() {
   try {
-    const sb = getSupabase();
-    const { error } = await sb.from('User').select('id').limit(1);
-    if (error) throw error;
+    if (process.env.NODE_ENV === 'production') {
+      const j = String(process.env.JWT_SECRET || '');
+      if (j.length < 32) {
+        console.warn(
+          '[security] JWT_SECRET is shorter than 32 characters. Use a long random string in production (e.g. openssl rand -base64 48).'
+        );
+      }
+    }
+    try {
+      const sb = getSupabase();
+      const { error } = await sb.from('User').select('id').limit(1);
+      if (error) console.warn('[api] Supabase connection warning:', error.message);
+    } catch (sbErr) {
+      console.warn('[api] Could not reach Supabase on startup:', sbErr.message || sbErr);
+    }
     const server = app.listen(PORT, () => {
       console.log(`API listening on ${PORT}`);
     });

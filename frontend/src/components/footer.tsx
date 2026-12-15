@@ -4,8 +4,8 @@ import { SITE_NAME } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="mt-20 border-t border-zinc-200 bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-950">
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-5">
+    <footer className="mt-20 border-t border-zinc-200 bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-950 print:hidden">
+      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-6">
         <div className="lg:col-span-2">
           <div className="flex flex-wrap items-center gap-3">
             <SiteLogoMark size={56} />
@@ -48,6 +48,11 @@ export function Footer() {
             <li>
               <Link href="/checkout" className="hover:text-amber-600">
                 Checkout
+              </Link>
+            </li>
+            <li>
+              <Link href="/orders/track" className="font-semibold text-amber-700 hover:text-amber-600 dark:text-amber-400">
+                🔍 Track Guest Order
               </Link>
             </li>
             <li>
@@ -113,6 +118,31 @@ export function Footer() {
             <li>
               <Link href="/dashboard/vendor" className="hover:text-amber-600">
                 Vendor portal
+              </Link>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p className="text-sm font-semibold text-zinc-900 dark:text-white">Campus</p>
+          <ul className="mt-2 space-y-2 text-sm text-zinc-600 dark:text-zinc-400">
+            <li>
+              <Link href="/orders" className="hover:text-amber-600">
+                Order tracking
+              </Link>
+            </li>
+            <li>
+              <Link href="/about#faq" className="hover:text-amber-600">
+                FAQ & policies
+              </Link>
+            </li>
+            <li>
+              <Link href="/about#campus-resources" className="hover:text-amber-600">
+                Resources for students
+              </Link>
+            </li>
+            <li>
+              <Link href="/contact" className="hover:text-amber-600">
+                Report a concern
               </Link>
             </li>
           </ul>

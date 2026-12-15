@@ -18,7 +18,7 @@ export function SiteLogoFull({ className, compact }: SiteLogoFullProps) {
 
   return (
     <Link href="/" className={`inline-flex items-center ${className ?? ""}`} aria-label={`${SITE_NAME} home`}>
-      <span className="rounded-lg bg-black px-2.5 py-1.5 shadow-sm ring-1 ring-zinc-800/90 dark:ring-amber-900/40">
+      <span className="overflow-hidden rounded-lg shadow-sm ring-1 ring-zinc-800/90 dark:ring-amber-900/40">
         <Image
           src={LOGO_BRAND_SRC}
           alt={SITE_NAME}

@@ -11,6 +11,13 @@ export type User = {
   email: string;
   role: UserRole;
   avatar?: string;
+  phone?: string;
+  shippingName?: string;
+  shippingPhone?: string;
+  shippingAltPhone?: string;
+  shippingLine1?: string;
+  shippingLine2?: string;
+  shippingCity?: string;
 };
 
 export type VendorProfile = {
