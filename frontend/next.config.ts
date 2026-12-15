@@ -11,6 +11,7 @@ const nextConfig: NextConfig = {
       { protocol: "http", hostname: "127.0.0.1", pathname: "/**" },
       { protocol: "https", hostname: "localhost", pathname: "/**" },
       { protocol: "https", hostname: "127.0.0.1", pathname: "/**" },
+      { protocol: "https", hostname: "ktumarketsell-sbcu.vercel.app", pathname: "/**" },
       { protocol: "https", hostname: "images.unsplash.com", pathname: "/**" },
       { protocol: "https", hostname: "cdn.dummyjson.com", pathname: "/**" },
       { protocol: "https", hostname: "picsum.photos", pathname: "/**" },

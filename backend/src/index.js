@@ -47,6 +47,8 @@ function corsAllowedOrigins() {
   const set = new Set(list);
   set.add('http://localhost:3000');
   set.add('http://127.0.0.1:3000');
+  // The deployed storefront, so the API works without extra CLIENT_URL configuration.
+  set.add('https://ktumarketsell.vercel.app');
   return [...set];
 }
 

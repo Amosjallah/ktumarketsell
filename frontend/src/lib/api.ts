@@ -1,6 +1,17 @@
+/** Used when NEXT_PUBLIC_API_URL is not set, e.g. a Vercel build with no environment variables. */
+const DEPLOYED_API_URL = "https://ktumarketsell-sbcu.vercel.app/api";
+
+function isLocalHost() {
+  if (typeof window === "undefined") return false;
+  return /^(localhost|127\.0\.0\.1|\[::1\])$/.test(window.location.hostname);
+}
+
 /** Base URL for JSON API (must end with `/api`). Missing suffix is fixed so requests are not sent to `/auth/...` on the origin root (404). */
 export function getApiBase() {
-  let base = (process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000/api").trim();
+  let base = (process.env.NEXT_PUBLIC_API_URL || "").trim();
+  if (!base) {
+    base = isLocalHost() ? "http://localhost:5000/api" : DEPLOYED_API_URL;
+  }
   base = base.replace(/\/+$/, "");
   if (!/\/api$/i.test(base)) {
     base = `${base}/api`;
