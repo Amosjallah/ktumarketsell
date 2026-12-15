@@ -1,11 +1,42 @@
 import fs from 'fs';
 import path from 'path';
+import os from 'os';
 import crypto from 'crypto';
 import bcrypt from 'bcryptjs';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DB_FILE = path.resolve(__dirname, '../../../mock-db.json');
+
+/** Bundled copy (backend/mock-db.json) first, then the legacy repo-root location. */
+const SEED_CANDIDATES = [
+  path.resolve(__dirname, '../../mock-db.json'),
+  path.resolve(__dirname, '../../../mock-db.json'),
+];
+
+function resolveSeedFile() {
+  const explicit = process.env.MOCK_DB_FILE;
+  if (explicit && fs.existsSync(explicit)) return explicit;
+  return SEED_CANDIDATES.find((p) => fs.existsSync(p)) || SEED_CANDIDATES[0];
+}
+
+/**
+ * Serverless hosts (Vercel) ship a read-only filesystem, so seed a writable copy in the
+ * temp directory once per instance instead of writing next to the bundled file.
+ */
+function resolveDbFile() {
+  const seed = resolveSeedFile();
+  if (process.env.VERCEL !== '1') return seed;
+  const tmpFile = path.join(os.tmpdir(), 'ktu-mock-db.json');
+  try {
+    if (!fs.existsSync(tmpFile)) fs.copyFileSync(seed, tmpFile);
+    return tmpFile;
+  } catch (e) {
+    console.error('Could not prepare a writable mock DB copy, using the bundled file:', e);
+    return seed;
+  }
+}
+
+const DB_FILE = resolveDbFile();
 
 const TABLES = [
   'User', 'Vendor', 'Category', 'Product', 'Review', 'Cart', 'CartItem',

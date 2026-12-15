@@ -28,7 +28,12 @@ import reportRoutes from './routes/reports.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const uploadDir = process.env.UPLOAD_DIR || path.join(__dirname, '../uploads');
-if (!fs.existsSync(uploadDir)) fs.mkdirSync(uploadDir, { recursive: true });
+try {
+  if (!fs.existsSync(uploadDir)) fs.mkdirSync(uploadDir, { recursive: true });
+} catch (e) {
+  // Serverless hosts mount a read-only filesystem; uploaded files are not persisted there.
+  console.warn('[api] Could not create the upload directory:', e.message);
+}
 
 const app = express();
 
@@ -180,4 +185,9 @@ async function start() {
   }
 }
 
-start();
+// On Vercel this module is imported into a serverless function, which must not open a port.
+if (process.env.VERCEL !== '1') {
+  start();
+}
+
+export default app;

@@ -7,7 +7,7 @@ import crypto from 'crypto';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DB_FILE = path.resolve(__dirname, '../../mock-db.json');
+const DB_FILE = path.resolve(__dirname, '../mock-db.json');
 
 function slugify(text) {
   return String(text)
